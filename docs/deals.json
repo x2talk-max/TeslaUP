@@ -1,0 +1,10331 @@
+{
+ "version": 1,
+ "source": "https://teslauptest.grok.me",
+ "fetchedAt": "2026-12-04T06:15:29.177Z",
+ "exportedAt": "2026-12-04T06:17:35.664Z",
+ "buyLine": 8,
+ "deals": [
+  {
+   "slug": "model-y-snow-chains-19",
+   "name": "Model Y 19/20-inch snow chains",
+   "category": "winter",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-17",
+   "summary": "Tesla Shop cut this set from $265 to $250 in the September 17, 2026 price pass. Steel chains for packed snow on 19- and 20-inch Model Y wheels. Confirm the diameter on your car — the 21-inch set is a different SKU.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 250,
+     "was": 265,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/",
+     "note": "Official set. Price change published September 17, 2026."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 265
+    },
+    {
+     "date": "2026-09-07",
+     "price": 265
+    },
+    {
+     "date": "2026-09-08",
+     "price": 265
+    },
+    {
+     "date": "2026-09-09",
+     "price": 265
+    },
+    {
+     "date": "2026-09-10",
+     "price": 265
+    },
+    {
+     "date": "2026-09-11",
+     "price": 265
+    },
+    {
+     "date": "2026-09-12",
+     "price": 265
+    },
+    {
+     "date": "2026-09-13",
+     "price": 265
+    },
+    {
+     "date": "2026-09-14",
+     "price": 265
+    },
+    {
+     "date": "2026-09-15",
+     "price": 265
+    },
+    {
+     "date": "2026-09-16",
+     "price": 265
+    },
+    {
+     "date": "2026-09-17",
+     "price": 250
+    },
+    {
+     "date": "2026-09-18",
+     "price": 250
+    },
+    {
+     "date": "2026-09-19",
+     "price": 250
+    },
+    {
+     "date": "2026-09-20",
+     "price": 250
+    },
+    {
+     "date": "2026-09-21",
+     "price": 250
+    },
+    {
+     "date": "2026-09-22",
+     "price": 250
+    },
+    {
+     "date": "2026-09-23",
+     "price": 250
+    },
+    {
+     "date": "2026-09-24",
+     "price": 250
+    },
+    {
+     "date": "2026-09-25",
+     "price": 250
+    },
+    {
+     "date": "2026-09-26",
+     "price": 250
+    },
+    {
+     "date": "2026-09-27",
+     "price": 250
+    },
+    {
+     "date": "2026-09-28",
+     "price": 250
+    },
+    {
+     "date": "2026-09-29",
+     "price": 250
+    },
+    {
+     "date": "2026-09-30",
+     "price": 250
+    },
+    {
+     "date": "2026-10-01",
+     "price": 250
+    },
+    {
+     "date": "2026-10-02",
+     "price": 250
+    },
+    {
+     "date": "2026-10-03",
+     "price": 250
+    },
+    {
+     "date": "2026-10-04",
+     "price": 250
+    },
+    {
+     "date": "2026-10-05",
+     "price": 250
+    },
+    {
+     "date": "2026-10-06",
+     "price": 250
+    },
+    {
+     "date": "2026-10-07",
+     "price": 250
+    },
+    {
+     "date": "2026-10-08",
+     "price": 250
+    },
+    {
+     "date": "2026-10-09",
+     "price": 250
+    },
+    {
+     "date": "2026-10-10",
+     "price": 250
+    },
+    {
+     "date": "2026-10-11",
+     "price": 250
+    },
+    {
+     "date": "2026-10-12",
+     "price": 250
+    },
+    {
+     "date": "2026-10-13",
+     "price": 250
+    },
+    {
+     "date": "2026-10-14",
+     "price": 250
+    },
+    {
+     "date": "2026-10-15",
+     "price": 250
+    },
+    {
+     "date": "2026-10-16",
+     "price": 250
+    },
+    {
+     "date": "2026-10-17",
+     "price": 250
+    },
+    {
+     "date": "2026-10-18",
+     "price": 250
+    },
+    {
+     "date": "2026-10-19",
+     "price": 250
+    },
+    {
+     "date": "2026-10-20",
+     "price": 250
+    },
+    {
+     "date": "2026-10-21",
+     "price": 250
+    },
+    {
+     "date": "2026-10-22",
+     "price": 250
+    },
+    {
+     "date": "2026-10-23",
+     "price": 250
+    },
+    {
+     "date": "2026-10-24",
+     "price": 250
+    },
+    {
+     "date": "2026-10-25",
+     "price": 250
+    },
+    {
+     "date": "2026-10-26",
+     "price": 250
+    },
+    {
+     "date": "2026-10-27",
+     "price": 250
+    },
+    {
+     "date": "2026-10-28",
+     "price": 250
+    },
+    {
+     "date": "2026-10-29",
+     "price": 250
+    },
+    {
+     "date": "2026-10-30",
+     "price": 250
+    },
+    {
+     "date": "2026-10-31",
+     "price": 250
+    },
+    {
+     "date": "2026-11-01",
+     "price": 250
+    },
+    {
+     "date": "2026-11-02",
+     "price": 250
+    },
+    {
+     "date": "2026-11-03",
+     "price": 250
+    },
+    {
+     "date": "2026-11-04",
+     "price": 250
+    },
+    {
+     "date": "2026-11-05",
+     "price": 250
+    },
+    {
+     "date": "2026-11-06",
+     "price": 250
+    },
+    {
+     "date": "2026-11-07",
+     "price": 250
+    },
+    {
+     "date": "2026-11-08",
+     "price": 250
+    },
+    {
+     "date": "2026-11-09",
+     "price": 250
+    },
+    {
+     "date": "2026-11-10",
+     "price": 250
+    },
+    {
+     "date": "2026-11-11",
+     "price": 250
+    },
+    {
+     "date": "2026-11-12",
+     "price": 250
+    },
+    {
+     "date": "2026-11-13",
+     "price": 250
+    },
+    {
+     "date": "2026-11-14",
+     "price": 250
+    },
+    {
+     "date": "2026-11-15",
+     "price": 250
+    },
+    {
+     "date": "2026-11-16",
+     "price": 250
+    },
+    {
+     "date": "2026-11-17",
+     "price": 250
+    },
+    {
+     "date": "2026-11-18",
+     "price": 250
+    },
+    {
+     "date": "2026-11-19",
+     "price": 250
+    },
+    {
+     "date": "2026-11-20",
+     "price": 250
+    },
+    {
+     "date": "2026-11-21",
+     "price": 250
+    },
+    {
+     "date": "2026-11-22",
+     "price": 250
+    },
+    {
+     "date": "2026-11-23",
+     "price": 250
+    },
+    {
+     "date": "2026-11-24",
+     "price": 250
+    },
+    {
+     "date": "2026-11-25",
+     "price": 250
+    },
+    {
+     "date": "2026-11-26",
+     "price": 250
+    },
+    {
+     "date": "2026-11-27",
+     "price": 250
+    },
+    {
+     "date": "2026-11-28",
+     "price": 250
+    },
+    {
+     "date": "2026-11-29",
+     "price": 250
+    },
+    {
+     "date": "2026-11-30",
+     "price": 250
+    },
+    {
+     "date": "2026-12-01",
+     "price": 250
+    },
+    {
+     "date": "2026-12-02",
+     "price": 250
+    },
+    {
+     "date": "2026-12-03",
+     "price": 250
+    },
+    {
+     "date": "2026-12-04",
+     "price": 250
+    }
+   ]
+  },
+  {
+   "slug": "model-y-snow-chains-21",
+   "name": "Model Y 21-inch snow chains",
+   "category": "winter",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-17",
+   "summary": "The 21-inch Model Y chain set dropped from $610 to $575 in the same September shop update. Bigger ticket than the 19/20-inch set, same direction.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 575,
+     "was": 610,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/",
+     "note": "Official set. Was $610."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 610
+    },
+    {
+     "date": "2026-09-07",
+     "price": 610
+    },
+    {
+     "date": "2026-09-08",
+     "price": 610
+    },
+    {
+     "date": "2026-09-09",
+     "price": 610
+    },
+    {
+     "date": "2026-09-10",
+     "price": 610
+    },
+    {
+     "date": "2026-09-11",
+     "price": 610
+    },
+    {
+     "date": "2026-09-12",
+     "price": 610
+    },
+    {
+     "date": "2026-09-13",
+     "price": 610
+    },
+    {
+     "date": "2026-09-14",
+     "price": 610
+    },
+    {
+     "date": "2026-09-15",
+     "price": 610
+    },
+    {
+     "date": "2026-09-16",
+     "price": 610
+    },
+    {
+     "date": "2026-09-17",
+     "price": 575
+    },
+    {
+     "date": "2026-09-18",
+     "price": 575
+    },
+    {
+     "date": "2026-09-19",
+     "price": 575
+    },
+    {
+     "date": "2026-09-20",
+     "price": 575
+    },
+    {
+     "date": "2026-09-21",
+     "price": 575
+    },
+    {
+     "date": "2026-09-22",
+     "price": 575
+    },
+    {
+     "date": "2026-09-23",
+     "price": 575
+    },
+    {
+     "date": "2026-09-24",
+     "price": 575
+    },
+    {
+     "date": "2026-09-25",
+     "price": 575
+    },
+    {
+     "date": "2026-09-26",
+     "price": 575
+    },
+    {
+     "date": "2026-09-27",
+     "price": 575
+    },
+    {
+     "date": "2026-09-28",
+     "price": 575
+    },
+    {
+     "date": "2026-09-29",
+     "price": 575
+    },
+    {
+     "date": "2026-09-30",
+     "price": 575
+    },
+    {
+     "date": "2026-10-01",
+     "price": 575
+    },
+    {
+     "date": "2026-10-02",
+     "price": 575
+    },
+    {
+     "date": "2026-10-03",
+     "price": 575
+    },
+    {
+     "date": "2026-10-04",
+     "price": 575
+    },
+    {
+     "date": "2026-10-05",
+     "price": 575
+    },
+    {
+     "date": "2026-10-06",
+     "price": 575
+    },
+    {
+     "date": "2026-10-07",
+     "price": 575
+    },
+    {
+     "date": "2026-10-08",
+     "price": 575
+    },
+    {
+     "date": "2026-10-09",
+     "price": 575
+    },
+    {
+     "date": "2026-10-10",
+     "price": 575
+    },
+    {
+     "date": "2026-10-11",
+     "price": 575
+    },
+    {
+     "date": "2026-10-12",
+     "price": 575
+    },
+    {
+     "date": "2026-10-13",
+     "price": 575
+    },
+    {
+     "date": "2026-10-14",
+     "price": 575
+    },
+    {
+     "date": "2026-10-15",
+     "price": 575
+    },
+    {
+     "date": "2026-10-16",
+     "price": 575
+    },
+    {
+     "date": "2026-10-17",
+     "price": 575
+    },
+    {
+     "date": "2026-10-18",
+     "price": 575
+    },
+    {
+     "date": "2026-10-19",
+     "price": 575
+    },
+    {
+     "date": "2026-10-20",
+     "price": 575
+    },
+    {
+     "date": "2026-10-21",
+     "price": 575
+    },
+    {
+     "date": "2026-10-22",
+     "price": 575
+    },
+    {
+     "date": "2026-10-23",
+     "price": 575
+    },
+    {
+     "date": "2026-10-24",
+     "price": 575
+    },
+    {
+     "date": "2026-10-25",
+     "price": 575
+    },
+    {
+     "date": "2026-10-26",
+     "price": 575
+    },
+    {
+     "date": "2026-10-27",
+     "price": 575
+    },
+    {
+     "date": "2026-10-28",
+     "price": 575
+    },
+    {
+     "date": "2026-10-29",
+     "price": 575
+    },
+    {
+     "date": "2026-10-30",
+     "price": 575
+    },
+    {
+     "date": "2026-10-31",
+     "price": 575
+    },
+    {
+     "date": "2026-11-01",
+     "price": 575
+    },
+    {
+     "date": "2026-11-02",
+     "price": 575
+    },
+    {
+     "date": "2026-11-03",
+     "price": 575
+    },
+    {
+     "date": "2026-11-04",
+     "price": 575
+    },
+    {
+     "date": "2026-11-05",
+     "price": 575
+    },
+    {
+     "date": "2026-11-06",
+     "price": 575
+    },
+    {
+     "date": "2026-11-07",
+     "price": 575
+    },
+    {
+     "date": "2026-11-08",
+     "price": 575
+    },
+    {
+     "date": "2026-11-09",
+     "price": 575
+    },
+    {
+     "date": "2026-11-10",
+     "price": 575
+    },
+    {
+     "date": "2026-11-11",
+     "price": 575
+    },
+    {
+     "date": "2026-11-12",
+     "price": 575
+    },
+    {
+     "date": "2026-11-13",
+     "price": 575
+    },
+    {
+     "date": "2026-11-14",
+     "price": 575
+    },
+    {
+     "date": "2026-11-15",
+     "price": 575
+    },
+    {
+     "date": "2026-11-16",
+     "price": 575
+    },
+    {
+     "date": "2026-11-17",
+     "price": 575
+    },
+    {
+     "date": "2026-11-18",
+     "price": 575
+    },
+    {
+     "date": "2026-11-19",
+     "price": 575
+    },
+    {
+     "date": "2026-11-20",
+     "price": 575
+    },
+    {
+     "date": "2026-11-21",
+     "price": 575
+    },
+    {
+     "date": "2026-11-22",
+     "price": 575
+    },
+    {
+     "date": "2026-11-23",
+     "price": 575
+    },
+    {
+     "date": "2026-11-24",
+     "price": 575
+    },
+    {
+     "date": "2026-11-25",
+     "price": 575
+    },
+    {
+     "date": "2026-11-26",
+     "price": 575
+    },
+    {
+     "date": "2026-11-27",
+     "price": 575
+    },
+    {
+     "date": "2026-11-28",
+     "price": 575
+    },
+    {
+     "date": "2026-11-29",
+     "price": 575
+    },
+    {
+     "date": "2026-11-30",
+     "price": 575
+    },
+    {
+     "date": "2026-12-01",
+     "price": 575
+    },
+    {
+     "date": "2026-12-02",
+     "price": 575
+    },
+    {
+     "date": "2026-12-03",
+     "price": 575
+    },
+    {
+     "date": "2026-12-04",
+     "price": 575
+    }
+   ]
+  },
+  {
+   "slug": "model-y-snow-socks",
+   "name": "Model Y 18/19-inch snow socks",
+   "category": "winter",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-17",
+   "summary": "Textile traction socks for 18- and 19-inch Model Y wheels. Tesla cut them from $105 to $95 on September 17, 2026. Socks are the cheaper alternative to chains where chains are restricted.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 95,
+     "was": 105,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/"
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 105
+    },
+    {
+     "date": "2026-09-07",
+     "price": 105
+    },
+    {
+     "date": "2026-09-08",
+     "price": 105
+    },
+    {
+     "date": "2026-09-09",
+     "price": 105
+    },
+    {
+     "date": "2026-09-10",
+     "price": 105
+    },
+    {
+     "date": "2026-09-11",
+     "price": 105
+    },
+    {
+     "date": "2026-09-12",
+     "price": 105
+    },
+    {
+     "date": "2026-09-13",
+     "price": 105
+    },
+    {
+     "date": "2026-09-14",
+     "price": 105
+    },
+    {
+     "date": "2026-09-15",
+     "price": 105
+    },
+    {
+     "date": "2026-09-16",
+     "price": 105
+    },
+    {
+     "date": "2026-09-17",
+     "price": 95
+    },
+    {
+     "date": "2026-09-18",
+     "price": 95
+    },
+    {
+     "date": "2026-09-19",
+     "price": 95
+    },
+    {
+     "date": "2026-09-20",
+     "price": 95
+    },
+    {
+     "date": "2026-09-21",
+     "price": 95
+    },
+    {
+     "date": "2026-09-22",
+     "price": 95
+    },
+    {
+     "date": "2026-09-23",
+     "price": 95
+    },
+    {
+     "date": "2026-09-24",
+     "price": 95
+    },
+    {
+     "date": "2026-09-25",
+     "price": 95
+    },
+    {
+     "date": "2026-09-26",
+     "price": 95
+    },
+    {
+     "date": "2026-09-27",
+     "price": 95
+    },
+    {
+     "date": "2026-09-28",
+     "price": 95
+    },
+    {
+     "date": "2026-09-29",
+     "price": 95
+    },
+    {
+     "date": "2026-09-30",
+     "price": 95
+    },
+    {
+     "date": "2026-10-01",
+     "price": 95
+    },
+    {
+     "date": "2026-10-02",
+     "price": 95
+    },
+    {
+     "date": "2026-10-03",
+     "price": 95
+    },
+    {
+     "date": "2026-10-04",
+     "price": 95
+    },
+    {
+     "date": "2026-10-05",
+     "price": 95
+    },
+    {
+     "date": "2026-10-06",
+     "price": 95
+    },
+    {
+     "date": "2026-10-07",
+     "price": 95
+    },
+    {
+     "date": "2026-10-08",
+     "price": 95
+    },
+    {
+     "date": "2026-10-09",
+     "price": 95
+    },
+    {
+     "date": "2026-10-10",
+     "price": 95
+    },
+    {
+     "date": "2026-10-11",
+     "price": 95
+    },
+    {
+     "date": "2026-10-12",
+     "price": 95
+    },
+    {
+     "date": "2026-10-13",
+     "price": 95
+    },
+    {
+     "date": "2026-10-14",
+     "price": 95
+    },
+    {
+     "date": "2026-10-15",
+     "price": 95
+    },
+    {
+     "date": "2026-10-16",
+     "price": 95
+    },
+    {
+     "date": "2026-10-17",
+     "price": 95
+    },
+    {
+     "date": "2026-10-18",
+     "price": 95
+    },
+    {
+     "date": "2026-10-19",
+     "price": 95
+    },
+    {
+     "date": "2026-10-20",
+     "price": 95
+    },
+    {
+     "date": "2026-10-21",
+     "price": 95
+    },
+    {
+     "date": "2026-10-22",
+     "price": 95
+    },
+    {
+     "date": "2026-10-23",
+     "price": 95
+    },
+    {
+     "date": "2026-10-24",
+     "price": 95
+    },
+    {
+     "date": "2026-10-25",
+     "price": 95
+    },
+    {
+     "date": "2026-10-26",
+     "price": 95
+    },
+    {
+     "date": "2026-10-27",
+     "price": 95
+    },
+    {
+     "date": "2026-10-28",
+     "price": 95
+    },
+    {
+     "date": "2026-10-29",
+     "price": 95
+    },
+    {
+     "date": "2026-10-30",
+     "price": 95
+    },
+    {
+     "date": "2026-10-31",
+     "price": 95
+    },
+    {
+     "date": "2026-11-01",
+     "price": 95
+    },
+    {
+     "date": "2026-11-02",
+     "price": 95
+    },
+    {
+     "date": "2026-11-03",
+     "price": 95
+    },
+    {
+     "date": "2026-11-04",
+     "price": 95
+    },
+    {
+     "date": "2026-11-05",
+     "price": 95
+    },
+    {
+     "date": "2026-11-06",
+     "price": 95
+    },
+    {
+     "date": "2026-11-07",
+     "price": 95
+    },
+    {
+     "date": "2026-11-08",
+     "price": 95
+    },
+    {
+     "date": "2026-11-09",
+     "price": 95
+    },
+    {
+     "date": "2026-11-10",
+     "price": 95
+    },
+    {
+     "date": "2026-11-11",
+     "price": 95
+    },
+    {
+     "date": "2026-11-12",
+     "price": 95
+    },
+    {
+     "date": "2026-11-13",
+     "price": 95
+    },
+    {
+     "date": "2026-11-14",
+     "price": 95
+    },
+    {
+     "date": "2026-11-15",
+     "price": 95
+    },
+    {
+     "date": "2026-11-16",
+     "price": 95
+    },
+    {
+     "date": "2026-11-17",
+     "price": 95
+    },
+    {
+     "date": "2026-11-18",
+     "price": 95
+    },
+    {
+     "date": "2026-11-19",
+     "price": 95
+    },
+    {
+     "date": "2026-11-20",
+     "price": 95
+    },
+    {
+     "date": "2026-11-21",
+     "price": 95
+    },
+    {
+     "date": "2026-11-22",
+     "price": 95
+    },
+    {
+     "date": "2026-11-23",
+     "price": 95
+    },
+    {
+     "date": "2026-11-24",
+     "price": 95
+    },
+    {
+     "date": "2026-11-25",
+     "price": 95
+    },
+    {
+     "date": "2026-11-26",
+     "price": 95
+    },
+    {
+     "date": "2026-11-27",
+     "price": 95
+    },
+    {
+     "date": "2026-11-28",
+     "price": 95
+    },
+    {
+     "date": "2026-11-29",
+     "price": 95
+    },
+    {
+     "date": "2026-11-30",
+     "price": 95
+    },
+    {
+     "date": "2026-12-01",
+     "price": 95
+    },
+    {
+     "date": "2026-12-02",
+     "price": 95
+    },
+    {
+     "date": "2026-12-03",
+     "price": 95
+    },
+    {
+     "date": "2026-12-04",
+     "price": 95
+    }
+   ]
+  },
+  {
+   "slug": "model-3-all-weather-liners",
+   "name": "Model 3 all-weather liner bundle",
+   "category": "mats",
+   "models": [
+    "3"
+   ],
+   "yearStart": 2024,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-17",
+   "summary": "Tesla’s own Model 3 all-weather liner bundle went the wrong way: $330 to $370 on September 17, 2026. A Tesery TPE set that also lists Model 3 was printed at $299 on August 10, with a 5% coupon on that page. Fitment is Highland-era (2024–2026). Older Model 3 carpet patterns are not this bundle.",
+   "offers": [
+    {
+     "seller": "Tesery",
+     "price": 284.05,
+     "was": 299,
+     "wasOn": "2026-08-10",
+     "url": "https://www.amazon.com/s?k=TESERY+TPE+all+weather+floor+mats+Tesla+Model+3&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "5% off coupon was on the product page August 10, 2026. $299 before coupon."
+    },
+    {
+     "seller": "Tesla Shop",
+     "price": 370,
+     "was": 330,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/",
+     "note": "Official bundle raised, not cut."
+    }
+   ],
+   "score": 0,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": 14,
+     "detail": "Tesery is −23.2% under Tesla Shop. That spread is wide enough to take the cheap print instead of waiting on the pack."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-07",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-08",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-09",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-10",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-11",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-12",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-13",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-14",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-15",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-16",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-17",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-18",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-19",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-20",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-21",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-22",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-23",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-24",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-25",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-26",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-27",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-28",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-29",
+     "price": 284.05
+    },
+    {
+     "date": "2026-09-30",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-01",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-02",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-03",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-04",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-05",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-06",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-07",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-08",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-09",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-10",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-11",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-12",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-13",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-14",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-15",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-16",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-17",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-18",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-19",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-20",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-21",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-22",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-23",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-24",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-25",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-26",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-27",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-28",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-29",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-30",
+     "price": 284.05
+    },
+    {
+     "date": "2026-10-31",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-01",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-02",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-03",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-04",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-05",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-06",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-07",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-08",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-09",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-10",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-11",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-12",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-13",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-14",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-15",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-16",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-17",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-18",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-19",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-20",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-21",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-22",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-23",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-24",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-25",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-26",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-27",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-28",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-29",
+     "price": 284.05
+    },
+    {
+     "date": "2026-11-30",
+     "price": 284.05
+    },
+    {
+     "date": "2026-12-01",
+     "price": 284.05
+    },
+    {
+     "date": "2026-12-02",
+     "price": 284.05
+    },
+    {
+     "date": "2026-12-03",
+     "price": 284.05
+    },
+    {
+     "date": "2026-12-04",
+     "price": 284.05
+    }
+   ]
+  },
+  {
+   "slug": "model-s-all-weather-liners",
+   "name": "Model S all-weather liner bundle",
+   "category": "mats",
+   "models": [
+    "S"
+   ],
+   "yearStart": 2021,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-17",
+   "summary": "Largest official hike in the September shop pass: the Model S all-weather liner bundle moved from $450 to $530. No cheaper custom-fit print was confirmed in the same check, so the call is on Tesla’s price alone.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 530,
+     "was": 450,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/"
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 450
+    },
+    {
+     "date": "2026-09-07",
+     "price": 450
+    },
+    {
+     "date": "2026-09-08",
+     "price": 450
+    },
+    {
+     "date": "2026-09-09",
+     "price": 450
+    },
+    {
+     "date": "2026-09-10",
+     "price": 450
+    },
+    {
+     "date": "2026-09-11",
+     "price": 450
+    },
+    {
+     "date": "2026-09-12",
+     "price": 450
+    },
+    {
+     "date": "2026-09-13",
+     "price": 450
+    },
+    {
+     "date": "2026-09-14",
+     "price": 450
+    },
+    {
+     "date": "2026-09-15",
+     "price": 450
+    },
+    {
+     "date": "2026-09-16",
+     "price": 450
+    },
+    {
+     "date": "2026-09-17",
+     "price": 530
+    },
+    {
+     "date": "2026-09-18",
+     "price": 530
+    },
+    {
+     "date": "2026-09-19",
+     "price": 530
+    },
+    {
+     "date": "2026-09-20",
+     "price": 530
+    },
+    {
+     "date": "2026-09-21",
+     "price": 530
+    },
+    {
+     "date": "2026-09-22",
+     "price": 530
+    },
+    {
+     "date": "2026-09-23",
+     "price": 530
+    },
+    {
+     "date": "2026-09-24",
+     "price": 530
+    },
+    {
+     "date": "2026-09-25",
+     "price": 530
+    },
+    {
+     "date": "2026-09-26",
+     "price": 530
+    },
+    {
+     "date": "2026-09-27",
+     "price": 530
+    },
+    {
+     "date": "2026-09-28",
+     "price": 530
+    },
+    {
+     "date": "2026-09-29",
+     "price": 530
+    },
+    {
+     "date": "2026-09-30",
+     "price": 530
+    },
+    {
+     "date": "2026-10-01",
+     "price": 530
+    },
+    {
+     "date": "2026-10-02",
+     "price": 530
+    },
+    {
+     "date": "2026-10-03",
+     "price": 530
+    },
+    {
+     "date": "2026-10-04",
+     "price": 530
+    },
+    {
+     "date": "2026-10-05",
+     "price": 530
+    },
+    {
+     "date": "2026-10-06",
+     "price": 530
+    },
+    {
+     "date": "2026-10-07",
+     "price": 530
+    },
+    {
+     "date": "2026-10-08",
+     "price": 530
+    },
+    {
+     "date": "2026-10-09",
+     "price": 530
+    },
+    {
+     "date": "2026-10-10",
+     "price": 530
+    },
+    {
+     "date": "2026-10-11",
+     "price": 530
+    },
+    {
+     "date": "2026-10-12",
+     "price": 530
+    },
+    {
+     "date": "2026-10-13",
+     "price": 530
+    },
+    {
+     "date": "2026-10-14",
+     "price": 530
+    },
+    {
+     "date": "2026-10-15",
+     "price": 530
+    },
+    {
+     "date": "2026-10-16",
+     "price": 530
+    },
+    {
+     "date": "2026-10-17",
+     "price": 530
+    },
+    {
+     "date": "2026-10-18",
+     "price": 530
+    },
+    {
+     "date": "2026-10-19",
+     "price": 530
+    },
+    {
+     "date": "2026-10-20",
+     "price": 530
+    },
+    {
+     "date": "2026-10-21",
+     "price": 530
+    },
+    {
+     "date": "2026-10-22",
+     "price": 530
+    },
+    {
+     "date": "2026-10-23",
+     "price": 530
+    },
+    {
+     "date": "2026-10-24",
+     "price": 530
+    },
+    {
+     "date": "2026-10-25",
+     "price": 530
+    },
+    {
+     "date": "2026-10-26",
+     "price": 530
+    },
+    {
+     "date": "2026-10-27",
+     "price": 530
+    },
+    {
+     "date": "2026-10-28",
+     "price": 530
+    },
+    {
+     "date": "2026-10-29",
+     "price": 530
+    },
+    {
+     "date": "2026-10-30",
+     "price": 530
+    },
+    {
+     "date": "2026-10-31",
+     "price": 530
+    },
+    {
+     "date": "2026-11-01",
+     "price": 530
+    },
+    {
+     "date": "2026-11-02",
+     "price": 530
+    },
+    {
+     "date": "2026-11-03",
+     "price": 530
+    },
+    {
+     "date": "2026-11-04",
+     "price": 530
+    },
+    {
+     "date": "2026-11-05",
+     "price": 530
+    },
+    {
+     "date": "2026-11-06",
+     "price": 530
+    },
+    {
+     "date": "2026-11-07",
+     "price": 530
+    },
+    {
+     "date": "2026-11-08",
+     "price": 530
+    },
+    {
+     "date": "2026-11-09",
+     "price": 530
+    },
+    {
+     "date": "2026-11-10",
+     "price": 530
+    },
+    {
+     "date": "2026-11-11",
+     "price": 530
+    },
+    {
+     "date": "2026-11-12",
+     "price": 530
+    },
+    {
+     "date": "2026-11-13",
+     "price": 530
+    },
+    {
+     "date": "2026-11-14",
+     "price": 530
+    },
+    {
+     "date": "2026-11-15",
+     "price": 530
+    },
+    {
+     "date": "2026-11-16",
+     "price": 530
+    },
+    {
+     "date": "2026-11-17",
+     "price": 530
+    },
+    {
+     "date": "2026-11-18",
+     "price": 530
+    },
+    {
+     "date": "2026-11-19",
+     "price": 530
+    },
+    {
+     "date": "2026-11-20",
+     "price": 530
+    },
+    {
+     "date": "2026-11-21",
+     "price": 530
+    },
+    {
+     "date": "2026-11-22",
+     "price": 530
+    },
+    {
+     "date": "2026-11-23",
+     "price": 530
+    },
+    {
+     "date": "2026-11-24",
+     "price": 530
+    },
+    {
+     "date": "2026-11-25",
+     "price": 530
+    },
+    {
+     "date": "2026-11-26",
+     "price": 530
+    },
+    {
+     "date": "2026-11-27",
+     "price": 530
+    },
+    {
+     "date": "2026-11-28",
+     "price": 530
+    },
+    {
+     "date": "2026-11-29",
+     "price": 530
+    },
+    {
+     "date": "2026-11-30",
+     "price": 530
+    },
+    {
+     "date": "2026-12-01",
+     "price": 530
+    },
+    {
+     "date": "2026-12-02",
+     "price": 530
+    },
+    {
+     "date": "2026-12-03",
+     "price": 530
+    },
+    {
+     "date": "2026-12-04",
+     "price": 530
+    }
+   ]
+  },
+  {
+   "slug": "juniper-tpe-mats",
+   "name": "Model Y Juniper TPE mat set",
+   "category": "mats",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2025,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-08-10",
+   "summary": "Juniper (2025–2026) full-coverage TPE sets, prints from August 10, 2026. T-Launch was the low print at $119.99. EVBASE listed $159 with a 20% coupon ($127.20). 3D MAXpider was $130.99. Tesery’s Y-and-3 set was $299 before a 5% coupon. These are not the official Tesla liner.",
+   "offers": [
+    {
+     "seller": "T-Launch",
+     "price": 119.99,
+     "url": "https://www.amazon.com/s?k=T-Launch+all+weather+TPE+floor+mats+Tesla+Model+Y+Juniper+2025&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "Lowest print on August 10, 2026. No earlier price on file."
+    },
+    {
+     "seller": "EVBASE",
+     "price": 127.2,
+     "was": 159,
+     "wasOn": "2026-08-10",
+     "url": "https://www.amazon.com/s?k=EVBASE+Model+Y+Juniper+full+coverage+floor+mats&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "20% coupon shown on the product page."
+    },
+    {
+     "seller": "3D MAXpider",
+     "price": 130.99,
+     "url": "https://www.amazon.com/s?k=3D+MAXpider+Tesla+Model+Y+all+weather+floor+mats&tag=teslaup20-20",
+     "sponsored": true
+    },
+    {
+     "seller": "Tesery",
+     "price": 284.05,
+     "was": 299,
+     "wasOn": "2026-08-10",
+     "url": "https://www.amazon.com/s?k=TESERY+TPE+all+weather+floor+mats+Tesla+Model+Y&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "5% coupon. Same family also lists Model 3."
+    }
+   ],
+   "score": -10,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": 4,
+     "detail": "T-Launch is only −5.7% under EVBASE. A small edge, not a reason by itself."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 119.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 119.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 119.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 119.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 119.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 119.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 119.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 119.99
+    }
+   ]
+  },
+  {
+   "slug": "cybertruck-floor-liners",
+   "name": "Cybertruck custom floor liners",
+   "category": "mats",
+   "models": [
+    "CT"
+   ],
+   "yearStart": 2024,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-21",
+   "summary": "Custom-fit Cybertruck liners, not universal trim-to-fit mats. WeatherTech HP FloorLiners were listed at $129.95–$144.95. A 3D MAXpider KAGU set was listed up to $239.99, with a set floor near $153.99. The score uses the $129.95 WeatherTech print.",
+   "offers": [
+    {
+     "seller": "WeatherTech",
+     "price": 129.95,
+     "url": "https://www.weathertech.com/",
+     "note": "HP FloorLiners, low end of the $129.95–$144.95 range on TRUCKiD."
+    },
+    {
+     "seller": "3D MAXpider",
+     "price": 153.99,
+     "url": "https://www.amazon.com/s?k=3D+MAXpider+KAGU+Cybertruck+floor+liner&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "Low end of a KAGU set range that ran up to $239.99."
+    }
+   ],
+   "score": 0,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": 14,
+     "detail": "WeatherTech is −15.6% under 3D MAXpider. That spread is wide enough to take the cheap print instead of waiting on the pack."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-07",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-08",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-09",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-10",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-11",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-12",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-13",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-14",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-15",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-16",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-17",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-18",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-19",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-20",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-21",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-22",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-23",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-24",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-25",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-26",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-27",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-28",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-29",
+     "price": 129.95
+    },
+    {
+     "date": "2026-09-30",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-01",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-02",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-03",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-04",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-05",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-06",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-07",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-08",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-09",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-10",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-11",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-12",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-13",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-14",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-15",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-16",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-17",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-18",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-19",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-20",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-21",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-22",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-23",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-24",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-25",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-26",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-27",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-28",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-29",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-30",
+     "price": 129.95
+    },
+    {
+     "date": "2026-10-31",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-01",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-02",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-03",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-04",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-05",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-06",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-07",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-08",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-09",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-10",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-11",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-12",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-13",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-14",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-15",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-16",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-17",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-18",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-19",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-20",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-21",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-22",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-23",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-24",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-25",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-26",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-27",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-28",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-29",
+     "price": 129.95
+    },
+    {
+     "date": "2026-11-30",
+     "price": 129.95
+    },
+    {
+     "date": "2026-12-01",
+     "price": 129.95
+    },
+    {
+     "date": "2026-12-02",
+     "price": 129.95
+    },
+    {
+     "date": "2026-12-03",
+     "price": 129.95
+    },
+    {
+     "date": "2026-12-04",
+     "price": 129.95
+    }
+   ]
+  },
+  {
+   "slug": "wall-connector",
+   "name": "Wall Connector",
+   "category": "charging",
+   "models": [
+    "3",
+    "Y",
+    "S",
+    "X",
+    "CT"
+   ],
+   "yearStart": 2012,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-17",
+   "summary": "Gen 3 Wall Connector, US shop price. It has been walking up all year: the September 17, 2026 pass moved it from $535 to $585. Hardwired home charger for every Tesla. Not the Universal model — that one includes a J1772 adapter and costs more.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 585,
+     "was": 535,
+     "wasOn": "2026-09-17",
+     "url": "https://www.tesla.com/charging/wall-connector",
+     "note": "US price. Canada moved further, to $815, in the same week."
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 535
+    },
+    {
+     "date": "2026-09-07",
+     "price": 535
+    },
+    {
+     "date": "2026-09-08",
+     "price": 535
+    },
+    {
+     "date": "2026-09-09",
+     "price": 535
+    },
+    {
+     "date": "2026-09-10",
+     "price": 535
+    },
+    {
+     "date": "2026-09-11",
+     "price": 535
+    },
+    {
+     "date": "2026-09-12",
+     "price": 535
+    },
+    {
+     "date": "2026-09-13",
+     "price": 535
+    },
+    {
+     "date": "2026-09-14",
+     "price": 535
+    },
+    {
+     "date": "2026-09-15",
+     "price": 535
+    },
+    {
+     "date": "2026-09-16",
+     "price": 535
+    },
+    {
+     "date": "2026-09-17",
+     "price": 585
+    },
+    {
+     "date": "2026-09-18",
+     "price": 585
+    },
+    {
+     "date": "2026-09-19",
+     "price": 585
+    },
+    {
+     "date": "2026-09-20",
+     "price": 585
+    },
+    {
+     "date": "2026-09-21",
+     "price": 585
+    },
+    {
+     "date": "2026-09-22",
+     "price": 585
+    },
+    {
+     "date": "2026-09-23",
+     "price": 585
+    },
+    {
+     "date": "2026-09-24",
+     "price": 585
+    },
+    {
+     "date": "2026-09-25",
+     "price": 585
+    },
+    {
+     "date": "2026-09-26",
+     "price": 585
+    },
+    {
+     "date": "2026-09-27",
+     "price": 585
+    },
+    {
+     "date": "2026-09-28",
+     "price": 585
+    },
+    {
+     "date": "2026-09-29",
+     "price": 585
+    },
+    {
+     "date": "2026-09-30",
+     "price": 585
+    },
+    {
+     "date": "2026-10-01",
+     "price": 585
+    },
+    {
+     "date": "2026-10-02",
+     "price": 585
+    },
+    {
+     "date": "2026-10-03",
+     "price": 585
+    },
+    {
+     "date": "2026-10-04",
+     "price": 585
+    },
+    {
+     "date": "2026-10-05",
+     "price": 585
+    },
+    {
+     "date": "2026-10-06",
+     "price": 585
+    },
+    {
+     "date": "2026-10-07",
+     "price": 585
+    },
+    {
+     "date": "2026-10-08",
+     "price": 585
+    },
+    {
+     "date": "2026-10-09",
+     "price": 585
+    },
+    {
+     "date": "2026-10-10",
+     "price": 585
+    },
+    {
+     "date": "2026-10-11",
+     "price": 585
+    },
+    {
+     "date": "2026-10-12",
+     "price": 585
+    },
+    {
+     "date": "2026-10-13",
+     "price": 585
+    },
+    {
+     "date": "2026-10-14",
+     "price": 585
+    },
+    {
+     "date": "2026-10-15",
+     "price": 585
+    },
+    {
+     "date": "2026-10-16",
+     "price": 585
+    },
+    {
+     "date": "2026-10-17",
+     "price": 585
+    },
+    {
+     "date": "2026-10-18",
+     "price": 585
+    },
+    {
+     "date": "2026-10-19",
+     "price": 585
+    },
+    {
+     "date": "2026-10-20",
+     "price": 585
+    },
+    {
+     "date": "2026-10-21",
+     "price": 585
+    },
+    {
+     "date": "2026-10-22",
+     "price": 585
+    },
+    {
+     "date": "2026-10-23",
+     "price": 585
+    },
+    {
+     "date": "2026-10-24",
+     "price": 585
+    },
+    {
+     "date": "2026-10-25",
+     "price": 585
+    },
+    {
+     "date": "2026-10-26",
+     "price": 585
+    },
+    {
+     "date": "2026-10-27",
+     "price": 585
+    },
+    {
+     "date": "2026-10-28",
+     "price": 585
+    },
+    {
+     "date": "2026-10-29",
+     "price": 585
+    },
+    {
+     "date": "2026-10-30",
+     "price": 585
+    },
+    {
+     "date": "2026-10-31",
+     "price": 585
+    },
+    {
+     "date": "2026-11-01",
+     "price": 585
+    },
+    {
+     "date": "2026-11-02",
+     "price": 585
+    },
+    {
+     "date": "2026-11-03",
+     "price": 585
+    },
+    {
+     "date": "2026-11-04",
+     "price": 585
+    },
+    {
+     "date": "2026-11-05",
+     "price": 585
+    },
+    {
+     "date": "2026-11-06",
+     "price": 585
+    },
+    {
+     "date": "2026-11-07",
+     "price": 585
+    },
+    {
+     "date": "2026-11-08",
+     "price": 585
+    },
+    {
+     "date": "2026-11-09",
+     "price": 585
+    },
+    {
+     "date": "2026-11-10",
+     "price": 585
+    },
+    {
+     "date": "2026-11-11",
+     "price": 585
+    },
+    {
+     "date": "2026-11-12",
+     "price": 585
+    },
+    {
+     "date": "2026-11-13",
+     "price": 585
+    },
+    {
+     "date": "2026-11-14",
+     "price": 585
+    },
+    {
+     "date": "2026-11-15",
+     "price": 585
+    },
+    {
+     "date": "2026-11-16",
+     "price": 585
+    },
+    {
+     "date": "2026-11-17",
+     "price": 585
+    },
+    {
+     "date": "2026-11-18",
+     "price": 585
+    },
+    {
+     "date": "2026-11-19",
+     "price": 585
+    },
+    {
+     "date": "2026-11-20",
+     "price": 585
+    },
+    {
+     "date": "2026-11-21",
+     "price": 585
+    },
+    {
+     "date": "2026-11-22",
+     "price": 585
+    },
+    {
+     "date": "2026-11-23",
+     "price": 585
+    },
+    {
+     "date": "2026-11-24",
+     "price": 585
+    },
+    {
+     "date": "2026-11-25",
+     "price": 585
+    },
+    {
+     "date": "2026-11-26",
+     "price": 585
+    },
+    {
+     "date": "2026-11-27",
+     "price": 585
+    },
+    {
+     "date": "2026-11-28",
+     "price": 585
+    },
+    {
+     "date": "2026-11-29",
+     "price": 585
+    },
+    {
+     "date": "2026-11-30",
+     "price": 585
+    },
+    {
+     "date": "2026-12-01",
+     "price": 585
+    },
+    {
+     "date": "2026-12-02",
+     "price": 585
+    },
+    {
+     "date": "2026-12-03",
+     "price": 585
+    },
+    {
+     "date": "2026-12-04",
+     "price": 585
+    }
+   ]
+  },
+  {
+   "slug": "universal-wall-connector",
+   "name": "Universal Wall Connector",
+   "category": "charging",
+   "models": [
+    "3",
+    "Y",
+    "S",
+    "X",
+    "CT"
+   ],
+   "yearStart": 2012,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-17",
+   "summary": "Wall Connector with an integrated J1772 adapter, so it can charge NACS and J1772 cars. US price rose from $600 to $660 on September 17, 2026. Buy it only if you actually need the adapter; otherwise the standard unit is the lower print.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 660,
+     "was": 600,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/"
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 600
+    },
+    {
+     "date": "2026-09-07",
+     "price": 600
+    },
+    {
+     "date": "2026-09-08",
+     "price": 600
+    },
+    {
+     "date": "2026-09-09",
+     "price": 600
+    },
+    {
+     "date": "2026-09-10",
+     "price": 600
+    },
+    {
+     "date": "2026-09-11",
+     "price": 600
+    },
+    {
+     "date": "2026-09-12",
+     "price": 600
+    },
+    {
+     "date": "2026-09-13",
+     "price": 600
+    },
+    {
+     "date": "2026-09-14",
+     "price": 600
+    },
+    {
+     "date": "2026-09-15",
+     "price": 600
+    },
+    {
+     "date": "2026-09-16",
+     "price": 600
+    },
+    {
+     "date": "2026-09-17",
+     "price": 660
+    },
+    {
+     "date": "2026-09-18",
+     "price": 660
+    },
+    {
+     "date": "2026-09-19",
+     "price": 660
+    },
+    {
+     "date": "2026-09-20",
+     "price": 660
+    },
+    {
+     "date": "2026-09-21",
+     "price": 660
+    },
+    {
+     "date": "2026-09-22",
+     "price": 660
+    },
+    {
+     "date": "2026-09-23",
+     "price": 660
+    },
+    {
+     "date": "2026-09-24",
+     "price": 660
+    },
+    {
+     "date": "2026-09-25",
+     "price": 660
+    },
+    {
+     "date": "2026-09-26",
+     "price": 660
+    },
+    {
+     "date": "2026-09-27",
+     "price": 660
+    },
+    {
+     "date": "2026-09-28",
+     "price": 660
+    },
+    {
+     "date": "2026-09-29",
+     "price": 660
+    },
+    {
+     "date": "2026-09-30",
+     "price": 660
+    },
+    {
+     "date": "2026-10-01",
+     "price": 660
+    },
+    {
+     "date": "2026-10-02",
+     "price": 660
+    },
+    {
+     "date": "2026-10-03",
+     "price": 660
+    },
+    {
+     "date": "2026-10-04",
+     "price": 660
+    },
+    {
+     "date": "2026-10-05",
+     "price": 660
+    },
+    {
+     "date": "2026-10-06",
+     "price": 660
+    },
+    {
+     "date": "2026-10-07",
+     "price": 660
+    },
+    {
+     "date": "2026-10-08",
+     "price": 660
+    },
+    {
+     "date": "2026-10-09",
+     "price": 660
+    },
+    {
+     "date": "2026-10-10",
+     "price": 660
+    },
+    {
+     "date": "2026-10-11",
+     "price": 660
+    },
+    {
+     "date": "2026-10-12",
+     "price": 660
+    },
+    {
+     "date": "2026-10-13",
+     "price": 660
+    },
+    {
+     "date": "2026-10-14",
+     "price": 660
+    },
+    {
+     "date": "2026-10-15",
+     "price": 660
+    },
+    {
+     "date": "2026-10-16",
+     "price": 660
+    },
+    {
+     "date": "2026-10-17",
+     "price": 660
+    },
+    {
+     "date": "2026-10-18",
+     "price": 660
+    },
+    {
+     "date": "2026-10-19",
+     "price": 660
+    },
+    {
+     "date": "2026-10-20",
+     "price": 660
+    },
+    {
+     "date": "2026-10-21",
+     "price": 660
+    },
+    {
+     "date": "2026-10-22",
+     "price": 660
+    },
+    {
+     "date": "2026-10-23",
+     "price": 660
+    },
+    {
+     "date": "2026-10-24",
+     "price": 660
+    },
+    {
+     "date": "2026-10-25",
+     "price": 660
+    },
+    {
+     "date": "2026-10-26",
+     "price": 660
+    },
+    {
+     "date": "2026-10-27",
+     "price": 660
+    },
+    {
+     "date": "2026-10-28",
+     "price": 660
+    },
+    {
+     "date": "2026-10-29",
+     "price": 660
+    },
+    {
+     "date": "2026-10-30",
+     "price": 660
+    },
+    {
+     "date": "2026-10-31",
+     "price": 660
+    },
+    {
+     "date": "2026-11-01",
+     "price": 660
+    },
+    {
+     "date": "2026-11-02",
+     "price": 660
+    },
+    {
+     "date": "2026-11-03",
+     "price": 660
+    },
+    {
+     "date": "2026-11-04",
+     "price": 660
+    },
+    {
+     "date": "2026-11-05",
+     "price": 660
+    },
+    {
+     "date": "2026-11-06",
+     "price": 660
+    },
+    {
+     "date": "2026-11-07",
+     "price": 660
+    },
+    {
+     "date": "2026-11-08",
+     "price": 660
+    },
+    {
+     "date": "2026-11-09",
+     "price": 660
+    },
+    {
+     "date": "2026-11-10",
+     "price": 660
+    },
+    {
+     "date": "2026-11-11",
+     "price": 660
+    },
+    {
+     "date": "2026-11-12",
+     "price": 660
+    },
+    {
+     "date": "2026-11-13",
+     "price": 660
+    },
+    {
+     "date": "2026-11-14",
+     "price": 660
+    },
+    {
+     "date": "2026-11-15",
+     "price": 660
+    },
+    {
+     "date": "2026-11-16",
+     "price": 660
+    },
+    {
+     "date": "2026-11-17",
+     "price": 660
+    },
+    {
+     "date": "2026-11-18",
+     "price": 660
+    },
+    {
+     "date": "2026-11-19",
+     "price": 660
+    },
+    {
+     "date": "2026-11-20",
+     "price": 660
+    },
+    {
+     "date": "2026-11-21",
+     "price": 660
+    },
+    {
+     "date": "2026-11-22",
+     "price": 660
+    },
+    {
+     "date": "2026-11-23",
+     "price": 660
+    },
+    {
+     "date": "2026-11-24",
+     "price": 660
+    },
+    {
+     "date": "2026-11-25",
+     "price": 660
+    },
+    {
+     "date": "2026-11-26",
+     "price": 660
+    },
+    {
+     "date": "2026-11-27",
+     "price": 660
+    },
+    {
+     "date": "2026-11-28",
+     "price": 660
+    },
+    {
+     "date": "2026-11-29",
+     "price": 660
+    },
+    {
+     "date": "2026-11-30",
+     "price": 660
+    },
+    {
+     "date": "2026-12-01",
+     "price": 660
+    },
+    {
+     "date": "2026-12-02",
+     "price": 660
+    },
+    {
+     "date": "2026-12-03",
+     "price": 660
+    },
+    {
+     "date": "2026-12-04",
+     "price": 660
+    }
+   ]
+  },
+  {
+   "slug": "model-y-hepa-kit",
+   "name": "Model Y HEPA + carbon filter",
+   "category": "filters",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": false,
+   "bigTicket": false,
+   "checked": "2026-09-17",
+   "summary": "Cabin filter kit for Model Y trims that use the HEPA housing. Tesla nudged it from $90 to $95 on September 17, 2026. Small move, wrong direction. Confirm the housing before you order — not every Y uses this kit.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 95,
+     "was": 90,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/"
+    }
+   ],
+   "score": -4,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 90
+    },
+    {
+     "date": "2026-09-07",
+     "price": 90
+    },
+    {
+     "date": "2026-09-08",
+     "price": 90
+    },
+    {
+     "date": "2026-09-09",
+     "price": 90
+    },
+    {
+     "date": "2026-09-10",
+     "price": 90
+    },
+    {
+     "date": "2026-09-11",
+     "price": 90
+    },
+    {
+     "date": "2026-09-12",
+     "price": 90
+    },
+    {
+     "date": "2026-09-13",
+     "price": 90
+    },
+    {
+     "date": "2026-09-14",
+     "price": 90
+    },
+    {
+     "date": "2026-09-15",
+     "price": 90
+    },
+    {
+     "date": "2026-09-16",
+     "price": 90
+    },
+    {
+     "date": "2026-09-17",
+     "price": 95
+    },
+    {
+     "date": "2026-09-18",
+     "price": 95
+    },
+    {
+     "date": "2026-09-19",
+     "price": 95
+    },
+    {
+     "date": "2026-09-20",
+     "price": 95
+    },
+    {
+     "date": "2026-09-21",
+     "price": 95
+    },
+    {
+     "date": "2026-09-22",
+     "price": 95
+    },
+    {
+     "date": "2026-09-23",
+     "price": 95
+    },
+    {
+     "date": "2026-09-24",
+     "price": 95
+    },
+    {
+     "date": "2026-09-25",
+     "price": 95
+    },
+    {
+     "date": "2026-09-26",
+     "price": 95
+    },
+    {
+     "date": "2026-09-27",
+     "price": 95
+    },
+    {
+     "date": "2026-09-28",
+     "price": 95
+    },
+    {
+     "date": "2026-09-29",
+     "price": 95
+    },
+    {
+     "date": "2026-09-30",
+     "price": 95
+    },
+    {
+     "date": "2026-10-01",
+     "price": 95
+    },
+    {
+     "date": "2026-10-02",
+     "price": 95
+    },
+    {
+     "date": "2026-10-03",
+     "price": 95
+    },
+    {
+     "date": "2026-10-04",
+     "price": 95
+    },
+    {
+     "date": "2026-10-05",
+     "price": 95
+    },
+    {
+     "date": "2026-10-06",
+     "price": 95
+    },
+    {
+     "date": "2026-10-07",
+     "price": 95
+    },
+    {
+     "date": "2026-10-08",
+     "price": 95
+    },
+    {
+     "date": "2026-10-09",
+     "price": 95
+    },
+    {
+     "date": "2026-10-10",
+     "price": 95
+    },
+    {
+     "date": "2026-10-11",
+     "price": 95
+    },
+    {
+     "date": "2026-10-12",
+     "price": 95
+    },
+    {
+     "date": "2026-10-13",
+     "price": 95
+    },
+    {
+     "date": "2026-10-14",
+     "price": 95
+    },
+    {
+     "date": "2026-10-15",
+     "price": 95
+    },
+    {
+     "date": "2026-10-16",
+     "price": 95
+    },
+    {
+     "date": "2026-10-17",
+     "price": 95
+    },
+    {
+     "date": "2026-10-18",
+     "price": 95
+    },
+    {
+     "date": "2026-10-19",
+     "price": 95
+    },
+    {
+     "date": "2026-10-20",
+     "price": 95
+    },
+    {
+     "date": "2026-10-21",
+     "price": 95
+    },
+    {
+     "date": "2026-10-22",
+     "price": 95
+    },
+    {
+     "date": "2026-10-23",
+     "price": 95
+    },
+    {
+     "date": "2026-10-24",
+     "price": 95
+    },
+    {
+     "date": "2026-10-25",
+     "price": 95
+    },
+    {
+     "date": "2026-10-26",
+     "price": 95
+    },
+    {
+     "date": "2026-10-27",
+     "price": 95
+    },
+    {
+     "date": "2026-10-28",
+     "price": 95
+    },
+    {
+     "date": "2026-10-29",
+     "price": 95
+    },
+    {
+     "date": "2026-10-30",
+     "price": 95
+    },
+    {
+     "date": "2026-10-31",
+     "price": 95
+    },
+    {
+     "date": "2026-11-01",
+     "price": 95
+    },
+    {
+     "date": "2026-11-02",
+     "price": 95
+    },
+    {
+     "date": "2026-11-03",
+     "price": 95
+    },
+    {
+     "date": "2026-11-04",
+     "price": 95
+    },
+    {
+     "date": "2026-11-05",
+     "price": 95
+    },
+    {
+     "date": "2026-11-06",
+     "price": 95
+    },
+    {
+     "date": "2026-11-07",
+     "price": 95
+    },
+    {
+     "date": "2026-11-08",
+     "price": 95
+    },
+    {
+     "date": "2026-11-09",
+     "price": 95
+    },
+    {
+     "date": "2026-11-10",
+     "price": 95
+    },
+    {
+     "date": "2026-11-11",
+     "price": 95
+    },
+    {
+     "date": "2026-11-12",
+     "price": 95
+    },
+    {
+     "date": "2026-11-13",
+     "price": 95
+    },
+    {
+     "date": "2026-11-14",
+     "price": 95
+    },
+    {
+     "date": "2026-11-15",
+     "price": 95
+    },
+    {
+     "date": "2026-11-16",
+     "price": 95
+    },
+    {
+     "date": "2026-11-17",
+     "price": 95
+    },
+    {
+     "date": "2026-11-18",
+     "price": 95
+    },
+    {
+     "date": "2026-11-19",
+     "price": 95
+    },
+    {
+     "date": "2026-11-20",
+     "price": 95
+    },
+    {
+     "date": "2026-11-21",
+     "price": 95
+    },
+    {
+     "date": "2026-11-22",
+     "price": 95
+    },
+    {
+     "date": "2026-11-23",
+     "price": 95
+    },
+    {
+     "date": "2026-11-24",
+     "price": 95
+    },
+    {
+     "date": "2026-11-25",
+     "price": 95
+    },
+    {
+     "date": "2026-11-26",
+     "price": 95
+    },
+    {
+     "date": "2026-11-27",
+     "price": 95
+    },
+    {
+     "date": "2026-11-28",
+     "price": 95
+    },
+    {
+     "date": "2026-11-29",
+     "price": 95
+    },
+    {
+     "date": "2026-11-30",
+     "price": 95
+    },
+    {
+     "date": "2026-12-01",
+     "price": 95
+    },
+    {
+     "date": "2026-12-02",
+     "price": 95
+    },
+    {
+     "date": "2026-12-03",
+     "price": 95
+    },
+    {
+     "date": "2026-12-04",
+     "price": 95
+    }
+   ]
+  },
+  {
+   "slug": "model-y-j1772-dock",
+   "name": "Model Y J1772 adapter door dock",
+   "category": "charging",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": false,
+   "bigTicket": false,
+   "checked": "2026-09-17",
+   "summary": "The little dock that holds a J1772 adapter in the charge-port door. Tesla raised it from $25 to $30. Cheap either way, but it is not on sale.",
+   "offers": [
+    {
+     "seller": "Tesla Shop",
+     "price": 30,
+     "was": 25,
+     "wasOn": "2026-09-17",
+     "url": "https://shop.tesla.com/"
+    }
+   ],
+   "score": -4,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 25
+    },
+    {
+     "date": "2026-09-07",
+     "price": 25
+    },
+    {
+     "date": "2026-09-08",
+     "price": 25
+    },
+    {
+     "date": "2026-09-09",
+     "price": 25
+    },
+    {
+     "date": "2026-09-10",
+     "price": 25
+    },
+    {
+     "date": "2026-09-11",
+     "price": 25
+    },
+    {
+     "date": "2026-09-12",
+     "price": 25
+    },
+    {
+     "date": "2026-09-13",
+     "price": 25
+    },
+    {
+     "date": "2026-09-14",
+     "price": 25
+    },
+    {
+     "date": "2026-09-15",
+     "price": 25
+    },
+    {
+     "date": "2026-09-16",
+     "price": 25
+    },
+    {
+     "date": "2026-09-17",
+     "price": 30
+    },
+    {
+     "date": "2026-09-18",
+     "price": 30
+    },
+    {
+     "date": "2026-09-19",
+     "price": 30
+    },
+    {
+     "date": "2026-09-20",
+     "price": 30
+    },
+    {
+     "date": "2026-09-21",
+     "price": 30
+    },
+    {
+     "date": "2026-09-22",
+     "price": 30
+    },
+    {
+     "date": "2026-09-23",
+     "price": 30
+    },
+    {
+     "date": "2026-09-24",
+     "price": 30
+    },
+    {
+     "date": "2026-09-25",
+     "price": 30
+    },
+    {
+     "date": "2026-09-26",
+     "price": 30
+    },
+    {
+     "date": "2026-09-27",
+     "price": 30
+    },
+    {
+     "date": "2026-09-28",
+     "price": 30
+    },
+    {
+     "date": "2026-09-29",
+     "price": 30
+    },
+    {
+     "date": "2026-09-30",
+     "price": 30
+    },
+    {
+     "date": "2026-10-01",
+     "price": 30
+    },
+    {
+     "date": "2026-10-02",
+     "price": 30
+    },
+    {
+     "date": "2026-10-03",
+     "price": 30
+    },
+    {
+     "date": "2026-10-04",
+     "price": 30
+    },
+    {
+     "date": "2026-10-05",
+     "price": 30
+    },
+    {
+     "date": "2026-10-06",
+     "price": 30
+    },
+    {
+     "date": "2026-10-07",
+     "price": 30
+    },
+    {
+     "date": "2026-10-08",
+     "price": 30
+    },
+    {
+     "date": "2026-10-09",
+     "price": 30
+    },
+    {
+     "date": "2026-10-10",
+     "price": 30
+    },
+    {
+     "date": "2026-10-11",
+     "price": 30
+    },
+    {
+     "date": "2026-10-12",
+     "price": 30
+    },
+    {
+     "date": "2026-10-13",
+     "price": 30
+    },
+    {
+     "date": "2026-10-14",
+     "price": 30
+    },
+    {
+     "date": "2026-10-15",
+     "price": 30
+    },
+    {
+     "date": "2026-10-16",
+     "price": 30
+    },
+    {
+     "date": "2026-10-17",
+     "price": 30
+    },
+    {
+     "date": "2026-10-18",
+     "price": 30
+    },
+    {
+     "date": "2026-10-19",
+     "price": 30
+    },
+    {
+     "date": "2026-10-20",
+     "price": 30
+    },
+    {
+     "date": "2026-10-21",
+     "price": 30
+    },
+    {
+     "date": "2026-10-22",
+     "price": 30
+    },
+    {
+     "date": "2026-10-23",
+     "price": 30
+    },
+    {
+     "date": "2026-10-24",
+     "price": 30
+    },
+    {
+     "date": "2026-10-25",
+     "price": 30
+    },
+    {
+     "date": "2026-10-26",
+     "price": 30
+    },
+    {
+     "date": "2026-10-27",
+     "price": 30
+    },
+    {
+     "date": "2026-10-28",
+     "price": 30
+    },
+    {
+     "date": "2026-10-29",
+     "price": 30
+    },
+    {
+     "date": "2026-10-30",
+     "price": 30
+    },
+    {
+     "date": "2026-10-31",
+     "price": 30
+    },
+    {
+     "date": "2026-11-01",
+     "price": 30
+    },
+    {
+     "date": "2026-11-02",
+     "price": 30
+    },
+    {
+     "date": "2026-11-03",
+     "price": 30
+    },
+    {
+     "date": "2026-11-04",
+     "price": 30
+    },
+    {
+     "date": "2026-11-05",
+     "price": 30
+    },
+    {
+     "date": "2026-11-06",
+     "price": 30
+    },
+    {
+     "date": "2026-11-07",
+     "price": 30
+    },
+    {
+     "date": "2026-11-08",
+     "price": 30
+    },
+    {
+     "date": "2026-11-09",
+     "price": 30
+    },
+    {
+     "date": "2026-11-10",
+     "price": 30
+    },
+    {
+     "date": "2026-11-11",
+     "price": 30
+    },
+    {
+     "date": "2026-11-12",
+     "price": 30
+    },
+    {
+     "date": "2026-11-13",
+     "price": 30
+    },
+    {
+     "date": "2026-11-14",
+     "price": 30
+    },
+    {
+     "date": "2026-11-15",
+     "price": 30
+    },
+    {
+     "date": "2026-11-16",
+     "price": 30
+    },
+    {
+     "date": "2026-11-17",
+     "price": 30
+    },
+    {
+     "date": "2026-11-18",
+     "price": 30
+    },
+    {
+     "date": "2026-11-19",
+     "price": 30
+    },
+    {
+     "date": "2026-11-20",
+     "price": 30
+    },
+    {
+     "date": "2026-11-21",
+     "price": 30
+    },
+    {
+     "date": "2026-11-22",
+     "price": 30
+    },
+    {
+     "date": "2026-11-23",
+     "price": 30
+    },
+    {
+     "date": "2026-11-24",
+     "price": 30
+    },
+    {
+     "date": "2026-11-25",
+     "price": 30
+    },
+    {
+     "date": "2026-11-26",
+     "price": 30
+    },
+    {
+     "date": "2026-11-27",
+     "price": 30
+    },
+    {
+     "date": "2026-11-28",
+     "price": 30
+    },
+    {
+     "date": "2026-11-29",
+     "price": 30
+    },
+    {
+     "date": "2026-11-30",
+     "price": 30
+    },
+    {
+     "date": "2026-12-01",
+     "price": 30
+    },
+    {
+     "date": "2026-12-02",
+     "price": 30
+    },
+    {
+     "date": "2026-12-03",
+     "price": 30
+    },
+    {
+     "date": "2026-12-04",
+     "price": 30
+    }
+   ]
+  },
+  {
+   "slug": "econour-sunshade",
+   "name": "EcoNour Model 3 / Y windshield shade",
+   "category": "shade",
+   "models": [
+    "3",
+    "Y"
+   ],
+   "yearStart": 2017,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-21",
+   "summary": "Folding windshield shade sold for Model 3 and Model Y. On September 21, 2026 it was a limited-time deal at $15.99 against a typical price of $29.99, with a very large review count. No-name front shades were printing near $13 — this score is on the EcoNour deal, not the cheapest unbranded cloth.",
+   "offers": [
+    {
+     "seller": "EcoNour on Amazon",
+     "price": 15.99,
+     "was": 29.99,
+     "wasOn": "2026-09-21",
+     "url": "https://www.amazon.com/s?k=EcoNour+windshield+sun+shade+Tesla+Model+3+Model+Y&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "Limited-time deal. Typical price shown as $29.99."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 29.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 15.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 15.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 15.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 15.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 15.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 15.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 15.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 15.99
+    }
+   ]
+  },
+  {
+   "slug": "juniper-roof-shade",
+   "name": "Juniper roof sunshade",
+   "category": "shade",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2025,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-21",
+   "summary": "Two-piece magnetic glass-roof shade for Model Y Juniper (2025–2026), including listings aimed at Model Y L. REEVAA’s black set was $49.99. No earlier price was printed, so this is a level check, not a markdown.",
+   "offers": [
+    {
+     "seller": "REEVAA on Amazon",
+     "price": 49.99,
+     "url": "https://www.amazon.com/s?k=REEVAA+Tesla+Model+Y+Juniper+roof+sunshade+2025+2026&tag=teslaup20-20",
+     "sponsored": true
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 49.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 49.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 49.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 49.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 49.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 49.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 49.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 49.99
+    }
+   ]
+  },
+  {
+   "slug": "juniper-screen-protector",
+   "name": "Juniper 16-inch screen protector",
+   "category": "screen",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2025,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-21",
+   "summary": "Matte glass for the 16-inch Juniper / Model Y L display. REEVAA’s 2-piece set was $34.99. Spigen Glas.tr EZ Fit was $39.99, with other sellers at $37.59. Fitment is the refreshed 16-inch screen, not the older Model Y.",
+   "offers": [
+    {
+     "seller": "REEVAA on Amazon",
+     "price": 34.99,
+     "url": "https://www.amazon.com/s?k=REEVAA+Tesla+screen+protector+Model+Y+2026+16+inch+matte&tag=teslaup20-20",
+     "sponsored": true
+    },
+    {
+     "seller": "Other Amazon sellers",
+     "price": 37.59,
+     "url": "https://www.amazon.com/s?k=Spigen+screen+protector+Tesla+Model+Y+2026+16+inch&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "More-buying-choices print under the Spigen listing."
+    },
+    {
+     "seller": "Spigen",
+     "price": 39.99,
+     "url": "https://www.amazon.com/s?k=Spigen+GlasTR+EZ+FIT+Model+Y+2026&tag=teslaup20-20",
+     "sponsored": true
+    }
+   ],
+   "score": -6,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": 8,
+     "detail": "REEVAA on Amazon is −6.9% under the next confirmed print (Other Amazon sellers). Modest, real undercut."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 34.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 34.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 34.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 34.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 34.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 34.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 34.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 34.99
+    }
+   ]
+  },
+  {
+   "slug": "cybertruck-running-boards",
+   "name": "Cybertruck running boards",
+   "category": "boards",
+   "models": [
+    "CT"
+   ],
+   "yearStart": 2024,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-09-21",
+   "summary": "Bolt-on side steps for 2024–2026 Cybertruck. The low print was a LONGKEES pair at $285.50 with a coupon that brought it to $268.37, next to a hollow-style set at $269.99. OEDRO was $399.99 and TESCYBERMODS $369.99. Metal steps are the kind of part that also shows up in Black Friday cuts.",
+   "offers": [
+    {
+     "seller": "LONGKEES on Amazon",
+     "price": 268.37,
+     "was": 285.5,
+     "wasOn": "2026-09-21",
+     "url": "https://www.amazon.com/s?k=Cybertruck+running+boards+LONGKEES&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "Coupon price on a $285.50 list."
+    },
+    {
+     "seller": "Amazon hollow-style set",
+     "price": 269.99,
+     "url": "https://www.amazon.com/s?k=Cybertruck+running+boards+4+piece+hollow&tag=teslaup20-20",
+     "sponsored": true
+    },
+    {
+     "seller": "TESCYBERMODS",
+     "price": 369.99,
+     "url": "https://www.amazon.com/s?k=TESCYBERMODS+Cybertruck+running+boards&tag=teslaup20-20",
+     "sponsored": true
+    },
+    {
+     "seller": "OEDRO",
+     "price": 399.99,
+     "url": "https://www.amazon.com/s?k=OEDRO+running+boards+Tesla+Cybertruck+2024+2026&tag=teslaup20-20",
+     "sponsored": true
+    }
+   ],
+   "score": 3,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -3,
+     "detail": "LONGKEES on Amazon and Amazon hollow-style set are bunched (−0.6% is not a real gap). The low end is crowded, not a lone deal."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-07",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-08",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-09",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-10",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-11",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-12",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-13",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-14",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-15",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-16",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-17",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-18",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-19",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-20",
+     "price": 285.5
+    },
+    {
+     "date": "2026-09-21",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-22",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-23",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-24",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-25",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-26",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-27",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-28",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-29",
+     "price": 268.37
+    },
+    {
+     "date": "2026-09-30",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-01",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-02",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-03",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-04",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-05",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-06",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-07",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-08",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-09",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-10",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-11",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-12",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-13",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-14",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-15",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-16",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-17",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-18",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-19",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-20",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-21",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-22",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-23",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-24",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-25",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-26",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-27",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-28",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-29",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-30",
+     "price": 268.37
+    },
+    {
+     "date": "2026-10-31",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-01",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-02",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-03",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-04",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-05",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-06",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-07",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-08",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-09",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-10",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-11",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-12",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-13",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-14",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-15",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-16",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-17",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-18",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-19",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-20",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-21",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-22",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-23",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-24",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-25",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-26",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-27",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-28",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-29",
+     "price": 268.37
+    },
+    {
+     "date": "2026-11-30",
+     "price": 268.37
+    },
+    {
+     "date": "2026-12-01",
+     "price": 268.37
+    },
+    {
+     "date": "2026-12-02",
+     "price": 268.37
+    },
+    {
+     "date": "2026-12-03",
+     "price": 268.37
+    },
+    {
+     "date": "2026-12-04",
+     "price": 268.37
+    }
+   ]
+  },
+  {
+   "slug": "kunist-juniper-cup-insert",
+   "name": "Juniper / Highland cup insert",
+   "category": "cups",
+   "models": [
+    "3",
+    "Y"
+   ],
+   "yearStart": 2024,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-21",
+   "summary": "TPE insert for the refreshed console, where a normal cup rocks. KUNIST lists it for 2025–2026 Model Y Juniper, 2026 Model Y L, and 2024–2026 Model 3 Highland. The Amazon print on September 21, 2026 was $9.99. It does not fit the pre-refresh console.",
+   "offers": [
+    {
+     "seller": "KUNIST on Amazon",
+     "price": 9.99,
+     "url": "https://www.amazon.com/dp/B0F18Z4GHR?tag=teslaup20-20",
+     "sponsored": true
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 9.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 9.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 9.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 9.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 9.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 9.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 9.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 9.99
+    }
+   ]
+  },
+  {
+   "slug": "ao-cupholder-insert",
+   "name": "2nd-gen console cup insert",
+   "category": "cups",
+   "models": [
+    "3",
+    "Y"
+   ],
+   "yearStart": 2021,
+   "yearEnd": 2024,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-29",
+   "summary": "Abstract Ocean’s insert for the second-generation Model 3 and Model Y console, not Highland or Juniper. US catalog price on September 29, 2026 was $14, against $19.99.",
+   "offers": [
+    {
+     "seller": "Abstract Ocean",
+     "price": 14,
+     "was": 19.99,
+     "wasOn": "2026-09-29",
+     "url": "https://www.abstractocean.com/products/m3yg2-cupholder-insert"
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 19.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 14
+    },
+    {
+     "date": "2026-09-30",
+     "price": 14
+    },
+    {
+     "date": "2026-10-01",
+     "price": 14
+    },
+    {
+     "date": "2026-10-02",
+     "price": 14
+    },
+    {
+     "date": "2026-10-03",
+     "price": 14
+    },
+    {
+     "date": "2026-10-04",
+     "price": 14
+    },
+    {
+     "date": "2026-10-05",
+     "price": 14
+    },
+    {
+     "date": "2026-10-06",
+     "price": 14
+    },
+    {
+     "date": "2026-10-07",
+     "price": 14
+    },
+    {
+     "date": "2026-10-08",
+     "price": 14
+    },
+    {
+     "date": "2026-10-09",
+     "price": 14
+    },
+    {
+     "date": "2026-10-10",
+     "price": 14
+    },
+    {
+     "date": "2026-10-11",
+     "price": 14
+    },
+    {
+     "date": "2026-10-12",
+     "price": 14
+    },
+    {
+     "date": "2026-10-13",
+     "price": 14
+    },
+    {
+     "date": "2026-10-14",
+     "price": 14
+    },
+    {
+     "date": "2026-10-15",
+     "price": 14
+    },
+    {
+     "date": "2026-10-16",
+     "price": 14
+    },
+    {
+     "date": "2026-10-17",
+     "price": 14
+    },
+    {
+     "date": "2026-10-18",
+     "price": 14
+    },
+    {
+     "date": "2026-10-19",
+     "price": 14
+    },
+    {
+     "date": "2026-10-20",
+     "price": 14
+    },
+    {
+     "date": "2026-10-21",
+     "price": 14
+    },
+    {
+     "date": "2026-10-22",
+     "price": 14
+    },
+    {
+     "date": "2026-10-23",
+     "price": 14
+    },
+    {
+     "date": "2026-10-24",
+     "price": 14
+    },
+    {
+     "date": "2026-10-25",
+     "price": 14
+    },
+    {
+     "date": "2026-10-26",
+     "price": 14
+    },
+    {
+     "date": "2026-10-27",
+     "price": 14
+    },
+    {
+     "date": "2026-10-28",
+     "price": 14
+    },
+    {
+     "date": "2026-10-29",
+     "price": 14
+    },
+    {
+     "date": "2026-10-30",
+     "price": 14
+    },
+    {
+     "date": "2026-10-31",
+     "price": 14
+    },
+    {
+     "date": "2026-11-01",
+     "price": 14
+    },
+    {
+     "date": "2026-11-02",
+     "price": 14
+    },
+    {
+     "date": "2026-11-03",
+     "price": 14
+    },
+    {
+     "date": "2026-11-04",
+     "price": 14
+    },
+    {
+     "date": "2026-11-05",
+     "price": 14
+    },
+    {
+     "date": "2026-11-06",
+     "price": 14
+    },
+    {
+     "date": "2026-11-07",
+     "price": 14
+    },
+    {
+     "date": "2026-11-08",
+     "price": 14
+    },
+    {
+     "date": "2026-11-09",
+     "price": 14
+    },
+    {
+     "date": "2026-11-10",
+     "price": 14
+    },
+    {
+     "date": "2026-11-11",
+     "price": 14
+    },
+    {
+     "date": "2026-11-12",
+     "price": 14
+    },
+    {
+     "date": "2026-11-13",
+     "price": 14
+    },
+    {
+     "date": "2026-11-14",
+     "price": 14
+    },
+    {
+     "date": "2026-11-15",
+     "price": 14
+    },
+    {
+     "date": "2026-11-16",
+     "price": 14
+    },
+    {
+     "date": "2026-11-17",
+     "price": 14
+    },
+    {
+     "date": "2026-11-18",
+     "price": 14
+    },
+    {
+     "date": "2026-11-19",
+     "price": 14
+    },
+    {
+     "date": "2026-11-20",
+     "price": 14
+    },
+    {
+     "date": "2026-11-21",
+     "price": 14
+    },
+    {
+     "date": "2026-11-22",
+     "price": 14
+    },
+    {
+     "date": "2026-11-23",
+     "price": 14
+    },
+    {
+     "date": "2026-11-24",
+     "price": 14
+    },
+    {
+     "date": "2026-11-25",
+     "price": 14
+    },
+    {
+     "date": "2026-11-26",
+     "price": 14
+    },
+    {
+     "date": "2026-11-27",
+     "price": 14
+    },
+    {
+     "date": "2026-11-28",
+     "price": 14
+    },
+    {
+     "date": "2026-11-29",
+     "price": 14
+    },
+    {
+     "date": "2026-11-30",
+     "price": 14
+    },
+    {
+     "date": "2026-12-01",
+     "price": 14
+    },
+    {
+     "date": "2026-12-02",
+     "price": 14
+    },
+    {
+     "date": "2026-12-03",
+     "price": 14
+    },
+    {
+     "date": "2026-12-04",
+     "price": 14
+    }
+   ]
+  },
+  {
+   "slug": "icbeamer-interior-leds",
+   "name": "Footwell and puddle LED bulbs",
+   "category": "lights",
+   "models": [
+    "3",
+    "Y",
+    "S",
+    "X"
+   ],
+   "yearStart": 2016,
+   "yearEnd": 2026,
+   "origin": "CN",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-29",
+   "summary": "Four plug-in LED bulbs for footwell, door puddle, trunk, and frunk on Model 3, Y, S, and X. Not a dash light strip. The purple 4-pack was $15.19 against an $18.99 list, with delivery dated October 1, 2026. Confirm the bulb if the car is a refresh.",
+   "offers": [
+    {
+     "seller": "ICBEAMER on Amazon",
+     "price": 15.19,
+     "was": 18.99,
+     "wasOn": "2026-09-29",
+     "url": "https://www.amazon.com/dp/B0C57W6F9K?tag=teslaup20-20",
+     "sponsored": true,
+     "note": "List price shown beside the $15.19 print."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 18.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 15.19
+    },
+    {
+     "date": "2026-09-30",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-01",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-02",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-03",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-04",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-05",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-06",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-07",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-08",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-09",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-10",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-11",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-12",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-13",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-14",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-15",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-16",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-17",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-18",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-19",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-20",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-21",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-22",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-23",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-24",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-25",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-26",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-27",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-28",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-29",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-30",
+     "price": 15.19
+    },
+    {
+     "date": "2026-10-31",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-01",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-02",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-03",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-04",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-05",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-06",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-07",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-08",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-09",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-10",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-11",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-12",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-13",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-14",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-15",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-16",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-17",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-18",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-19",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-20",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-21",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-22",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-23",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-24",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-25",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-26",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-27",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-28",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-29",
+     "price": 15.19
+    },
+    {
+     "date": "2026-11-30",
+     "price": 15.19
+    },
+    {
+     "date": "2026-12-01",
+     "price": 15.19
+    },
+    {
+     "date": "2026-12-02",
+     "price": 15.19
+    },
+    {
+     "date": "2026-12-03",
+     "price": 15.19
+    },
+    {
+     "date": "2026-12-04",
+     "price": 15.19
+    }
+   ]
+  },
+  {
+   "slug": "ao-dash-led-strip",
+   "name": "Dash ambient LED strip",
+   "category": "lights",
+   "models": [
+    "3",
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2024,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-26",
+   "summary": "App-controlled dash strip for pre-refresh Model 3 and Model Y that have the glovebox USB. Abstract Ocean had it at $80, down from $129, on September 26, 2026. Not for Highland or Juniper. Reversible install.",
+   "offers": [
+    {
+     "seller": "Abstract Ocean",
+     "price": 80,
+     "was": 129,
+     "wasOn": "2026-09-26",
+     "url": "https://www.abstractocean.com/products/full-color-animated-dash-led-light-strip-for-tesla-model-3-y",
+     "note": "US price. Ships from their Texas warehouse."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 129
+    },
+    {
+     "date": "2026-09-07",
+     "price": 129
+    },
+    {
+     "date": "2026-09-08",
+     "price": 129
+    },
+    {
+     "date": "2026-09-09",
+     "price": 129
+    },
+    {
+     "date": "2026-09-10",
+     "price": 129
+    },
+    {
+     "date": "2026-09-11",
+     "price": 129
+    },
+    {
+     "date": "2026-09-12",
+     "price": 129
+    },
+    {
+     "date": "2026-09-13",
+     "price": 129
+    },
+    {
+     "date": "2026-09-14",
+     "price": 129
+    },
+    {
+     "date": "2026-09-15",
+     "price": 129
+    },
+    {
+     "date": "2026-09-16",
+     "price": 129
+    },
+    {
+     "date": "2026-09-17",
+     "price": 129
+    },
+    {
+     "date": "2026-09-18",
+     "price": 129
+    },
+    {
+     "date": "2026-09-19",
+     "price": 129
+    },
+    {
+     "date": "2026-09-20",
+     "price": 129
+    },
+    {
+     "date": "2026-09-21",
+     "price": 129
+    },
+    {
+     "date": "2026-09-22",
+     "price": 129
+    },
+    {
+     "date": "2026-09-23",
+     "price": 129
+    },
+    {
+     "date": "2026-09-24",
+     "price": 129
+    },
+    {
+     "date": "2026-09-25",
+     "price": 129
+    },
+    {
+     "date": "2026-09-26",
+     "price": 80
+    },
+    {
+     "date": "2026-09-27",
+     "price": 80
+    },
+    {
+     "date": "2026-09-28",
+     "price": 80
+    },
+    {
+     "date": "2026-09-29",
+     "price": 80
+    },
+    {
+     "date": "2026-09-30",
+     "price": 80
+    },
+    {
+     "date": "2026-10-01",
+     "price": 80
+    },
+    {
+     "date": "2026-10-02",
+     "price": 80
+    },
+    {
+     "date": "2026-10-03",
+     "price": 80
+    },
+    {
+     "date": "2026-10-04",
+     "price": 80
+    },
+    {
+     "date": "2026-10-05",
+     "price": 80
+    },
+    {
+     "date": "2026-10-06",
+     "price": 80
+    },
+    {
+     "date": "2026-10-07",
+     "price": 80
+    },
+    {
+     "date": "2026-10-08",
+     "price": 80
+    },
+    {
+     "date": "2026-10-09",
+     "price": 80
+    },
+    {
+     "date": "2026-10-10",
+     "price": 80
+    },
+    {
+     "date": "2026-10-11",
+     "price": 80
+    },
+    {
+     "date": "2026-10-12",
+     "price": 80
+    },
+    {
+     "date": "2026-10-13",
+     "price": 80
+    },
+    {
+     "date": "2026-10-14",
+     "price": 80
+    },
+    {
+     "date": "2026-10-15",
+     "price": 80
+    },
+    {
+     "date": "2026-10-16",
+     "price": 80
+    },
+    {
+     "date": "2026-10-17",
+     "price": 80
+    },
+    {
+     "date": "2026-10-18",
+     "price": 80
+    },
+    {
+     "date": "2026-10-19",
+     "price": 80
+    },
+    {
+     "date": "2026-10-20",
+     "price": 80
+    },
+    {
+     "date": "2026-10-21",
+     "price": 80
+    },
+    {
+     "date": "2026-10-22",
+     "price": 80
+    },
+    {
+     "date": "2026-10-23",
+     "price": 80
+    },
+    {
+     "date": "2026-10-24",
+     "price": 80
+    },
+    {
+     "date": "2026-10-25",
+     "price": 80
+    },
+    {
+     "date": "2026-10-26",
+     "price": 80
+    },
+    {
+     "date": "2026-10-27",
+     "price": 80
+    },
+    {
+     "date": "2026-10-28",
+     "price": 80
+    },
+    {
+     "date": "2026-10-29",
+     "price": 80
+    },
+    {
+     "date": "2026-10-30",
+     "price": 80
+    },
+    {
+     "date": "2026-10-31",
+     "price": 80
+    },
+    {
+     "date": "2026-11-01",
+     "price": 80
+    },
+    {
+     "date": "2026-11-02",
+     "price": 80
+    },
+    {
+     "date": "2026-11-03",
+     "price": 80
+    },
+    {
+     "date": "2026-11-04",
+     "price": 80
+    },
+    {
+     "date": "2026-11-05",
+     "price": 80
+    },
+    {
+     "date": "2026-11-06",
+     "price": 80
+    },
+    {
+     "date": "2026-11-07",
+     "price": 80
+    },
+    {
+     "date": "2026-11-08",
+     "price": 80
+    },
+    {
+     "date": "2026-11-09",
+     "price": 80
+    },
+    {
+     "date": "2026-11-10",
+     "price": 80
+    },
+    {
+     "date": "2026-11-11",
+     "price": 80
+    },
+    {
+     "date": "2026-11-12",
+     "price": 80
+    },
+    {
+     "date": "2026-11-13",
+     "price": 80
+    },
+    {
+     "date": "2026-11-14",
+     "price": 80
+    },
+    {
+     "date": "2026-11-15",
+     "price": 80
+    },
+    {
+     "date": "2026-11-16",
+     "price": 80
+    },
+    {
+     "date": "2026-11-17",
+     "price": 80
+    },
+    {
+     "date": "2026-11-18",
+     "price": 80
+    },
+    {
+     "date": "2026-11-19",
+     "price": 80
+    },
+    {
+     "date": "2026-11-20",
+     "price": 80
+    },
+    {
+     "date": "2026-11-21",
+     "price": 80
+    },
+    {
+     "date": "2026-11-22",
+     "price": 80
+    },
+    {
+     "date": "2026-11-23",
+     "price": 80
+    },
+    {
+     "date": "2026-11-24",
+     "price": 80
+    },
+    {
+     "date": "2026-11-25",
+     "price": 80
+    },
+    {
+     "date": "2026-11-26",
+     "price": 80
+    },
+    {
+     "date": "2026-11-27",
+     "price": 80
+    },
+    {
+     "date": "2026-11-28",
+     "price": 80
+    },
+    {
+     "date": "2026-11-29",
+     "price": 80
+    },
+    {
+     "date": "2026-11-30",
+     "price": 80
+    },
+    {
+     "date": "2026-12-01",
+     "price": 80
+    },
+    {
+     "date": "2026-12-02",
+     "price": 80
+    },
+    {
+     "date": "2026-12-03",
+     "price": 80
+    },
+    {
+     "date": "2026-12-04",
+     "price": 80
+    }
+   ]
+  },
+  {
+   "slug": "model-y-front-ppf",
+   "name": "Model Y front PPF, DIY",
+   "category": "ppf",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2025,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-12-04",
+   "summary": "Pre-cut front paint-protection kit for Model Y 2020–2025, not Juniper. DIY Wrap Club in Chattanooga lists it from $599 against $699. You install it. A shop frontal is often a few thousand, which is the labor this kit skips.",
+   "offers": [
+    {
+     "seller": "DIY Wrap Club",
+     "price": 599,
+     "was": 699,
+     "wasOn": "2026-09-29",
+     "url": "https://www.diywrapclub.com/products/diy-front-protection-kit-ppf-for-model-y",
+     "note": "Starting price."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 699
+    },
+    {
+     "date": "2026-09-07",
+     "price": 699
+    },
+    {
+     "date": "2026-09-08",
+     "price": 699
+    },
+    {
+     "date": "2026-09-09",
+     "price": 699
+    },
+    {
+     "date": "2026-09-10",
+     "price": 699
+    },
+    {
+     "date": "2026-09-11",
+     "price": 699
+    },
+    {
+     "date": "2026-09-12",
+     "price": 699
+    },
+    {
+     "date": "2026-09-13",
+     "price": 699
+    },
+    {
+     "date": "2026-09-14",
+     "price": 699
+    },
+    {
+     "date": "2026-09-15",
+     "price": 699
+    },
+    {
+     "date": "2026-09-16",
+     "price": 699
+    },
+    {
+     "date": "2026-09-17",
+     "price": 699
+    },
+    {
+     "date": "2026-09-18",
+     "price": 699
+    },
+    {
+     "date": "2026-09-19",
+     "price": 699
+    },
+    {
+     "date": "2026-09-20",
+     "price": 699
+    },
+    {
+     "date": "2026-09-21",
+     "price": 699
+    },
+    {
+     "date": "2026-09-22",
+     "price": 699
+    },
+    {
+     "date": "2026-09-23",
+     "price": 699
+    },
+    {
+     "date": "2026-09-24",
+     "price": 699
+    },
+    {
+     "date": "2026-09-25",
+     "price": 699
+    },
+    {
+     "date": "2026-09-26",
+     "price": 699
+    },
+    {
+     "date": "2026-09-27",
+     "price": 699
+    },
+    {
+     "date": "2026-09-28",
+     "price": 699
+    },
+    {
+     "date": "2026-09-29",
+     "price": 599
+    },
+    {
+     "date": "2026-09-30",
+     "price": 599
+    },
+    {
+     "date": "2026-10-01",
+     "price": 599
+    },
+    {
+     "date": "2026-10-02",
+     "price": 599
+    },
+    {
+     "date": "2026-10-03",
+     "price": 599
+    },
+    {
+     "date": "2026-10-04",
+     "price": 599
+    },
+    {
+     "date": "2026-10-05",
+     "price": 599
+    },
+    {
+     "date": "2026-10-06",
+     "price": 599
+    },
+    {
+     "date": "2026-10-07",
+     "price": 599
+    },
+    {
+     "date": "2026-10-08",
+     "price": 599
+    },
+    {
+     "date": "2026-10-09",
+     "price": 599
+    },
+    {
+     "date": "2026-10-10",
+     "price": 599
+    },
+    {
+     "date": "2026-10-11",
+     "price": 599
+    },
+    {
+     "date": "2026-10-12",
+     "price": 599
+    },
+    {
+     "date": "2026-10-13",
+     "price": 599
+    },
+    {
+     "date": "2026-10-14",
+     "price": 599
+    },
+    {
+     "date": "2026-10-15",
+     "price": 599
+    },
+    {
+     "date": "2026-10-16",
+     "price": 599
+    },
+    {
+     "date": "2026-10-17",
+     "price": 599
+    },
+    {
+     "date": "2026-10-18",
+     "price": 599
+    },
+    {
+     "date": "2026-10-19",
+     "price": 599
+    },
+    {
+     "date": "2026-10-20",
+     "price": 599
+    },
+    {
+     "date": "2026-10-21",
+     "price": 599
+    },
+    {
+     "date": "2026-10-22",
+     "price": 599
+    },
+    {
+     "date": "2026-10-23",
+     "price": 599
+    },
+    {
+     "date": "2026-10-24",
+     "price": 599
+    },
+    {
+     "date": "2026-10-25",
+     "price": 599
+    },
+    {
+     "date": "2026-10-26",
+     "price": 599
+    },
+    {
+     "date": "2026-10-27",
+     "price": 599
+    },
+    {
+     "date": "2026-10-28",
+     "price": 599
+    },
+    {
+     "date": "2026-10-29",
+     "price": 599
+    },
+    {
+     "date": "2026-10-30",
+     "price": 599
+    },
+    {
+     "date": "2026-10-31",
+     "price": 599
+    },
+    {
+     "date": "2026-11-01",
+     "price": 599
+    },
+    {
+     "date": "2026-11-02",
+     "price": 599
+    },
+    {
+     "date": "2026-11-03",
+     "price": 599
+    },
+    {
+     "date": "2026-11-04",
+     "price": 599
+    },
+    {
+     "date": "2026-11-05",
+     "price": 599
+    },
+    {
+     "date": "2026-11-06",
+     "price": 599
+    },
+    {
+     "date": "2026-11-07",
+     "price": 599
+    },
+    {
+     "date": "2026-11-08",
+     "price": 599
+    },
+    {
+     "date": "2026-11-09",
+     "price": 599
+    },
+    {
+     "date": "2026-11-10",
+     "price": 599
+    },
+    {
+     "date": "2026-11-11",
+     "price": 599
+    },
+    {
+     "date": "2026-11-12",
+     "price": 599
+    },
+    {
+     "date": "2026-11-13",
+     "price": 599
+    },
+    {
+     "date": "2026-11-14",
+     "price": 599
+    },
+    {
+     "date": "2026-11-15",
+     "price": 599
+    },
+    {
+     "date": "2026-11-16",
+     "price": 599
+    },
+    {
+     "date": "2026-11-17",
+     "price": 599
+    },
+    {
+     "date": "2026-11-18",
+     "price": 599
+    },
+    {
+     "date": "2026-11-19",
+     "price": 599
+    },
+    {
+     "date": "2026-11-20",
+     "price": 599
+    },
+    {
+     "date": "2026-11-21",
+     "price": 599
+    },
+    {
+     "date": "2026-11-22",
+     "price": 599
+    },
+    {
+     "date": "2026-11-23",
+     "price": 599
+    },
+    {
+     "date": "2026-11-24",
+     "price": 599
+    },
+    {
+     "date": "2026-11-25",
+     "price": 599
+    },
+    {
+     "date": "2026-11-26",
+     "price": 599
+    },
+    {
+     "date": "2026-11-27",
+     "price": 599
+    },
+    {
+     "date": "2026-11-28",
+     "price": 599
+    },
+    {
+     "date": "2026-11-29",
+     "price": 599
+    },
+    {
+     "date": "2026-11-30",
+     "price": 599
+    },
+    {
+     "date": "2026-12-01",
+     "price": 599
+    },
+    {
+     "date": "2026-12-02",
+     "price": 599
+    },
+    {
+     "date": "2026-12-03",
+     "price": 599
+    },
+    {
+     "date": "2026-12-04",
+     "price": 599
+    }
+   ]
+  },
+  {
+   "slug": "juniper-front-ppf",
+   "name": "Juniper front PPF, DIY",
+   "category": "ppf",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2025,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": true,
+   "checked": "2026-12-04",
+   "summary": "Premium pre-cut front kit for Model Y Juniper. Same shop, same shape of deal: from $599 against $699 on September 29, 2026. Do not order the 2020–2025 pattern for a Juniper nose.",
+   "offers": [
+    {
+     "seller": "DIY Wrap Club",
+     "price": 599,
+     "was": 699,
+     "wasOn": "2026-09-29",
+     "url": "https://www.diywrapclub.com/products/diy-front-protection-kit-ppf-for-model-y-juniper",
+     "note": "Starting price."
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 699
+    },
+    {
+     "date": "2026-09-07",
+     "price": 699
+    },
+    {
+     "date": "2026-09-08",
+     "price": 699
+    },
+    {
+     "date": "2026-09-09",
+     "price": 699
+    },
+    {
+     "date": "2026-09-10",
+     "price": 699
+    },
+    {
+     "date": "2026-09-11",
+     "price": 699
+    },
+    {
+     "date": "2026-09-12",
+     "price": 699
+    },
+    {
+     "date": "2026-09-13",
+     "price": 699
+    },
+    {
+     "date": "2026-09-14",
+     "price": 699
+    },
+    {
+     "date": "2026-09-15",
+     "price": 699
+    },
+    {
+     "date": "2026-09-16",
+     "price": 699
+    },
+    {
+     "date": "2026-09-17",
+     "price": 699
+    },
+    {
+     "date": "2026-09-18",
+     "price": 699
+    },
+    {
+     "date": "2026-09-19",
+     "price": 699
+    },
+    {
+     "date": "2026-09-20",
+     "price": 699
+    },
+    {
+     "date": "2026-09-21",
+     "price": 699
+    },
+    {
+     "date": "2026-09-22",
+     "price": 699
+    },
+    {
+     "date": "2026-09-23",
+     "price": 699
+    },
+    {
+     "date": "2026-09-24",
+     "price": 699
+    },
+    {
+     "date": "2026-09-25",
+     "price": 699
+    },
+    {
+     "date": "2026-09-26",
+     "price": 699
+    },
+    {
+     "date": "2026-09-27",
+     "price": 699
+    },
+    {
+     "date": "2026-09-28",
+     "price": 699
+    },
+    {
+     "date": "2026-09-29",
+     "price": 599
+    },
+    {
+     "date": "2026-09-30",
+     "price": 599
+    },
+    {
+     "date": "2026-10-01",
+     "price": 599
+    },
+    {
+     "date": "2026-10-02",
+     "price": 599
+    },
+    {
+     "date": "2026-10-03",
+     "price": 599
+    },
+    {
+     "date": "2026-10-04",
+     "price": 599
+    },
+    {
+     "date": "2026-10-05",
+     "price": 599
+    },
+    {
+     "date": "2026-10-06",
+     "price": 599
+    },
+    {
+     "date": "2026-10-07",
+     "price": 599
+    },
+    {
+     "date": "2026-10-08",
+     "price": 599
+    },
+    {
+     "date": "2026-10-09",
+     "price": 599
+    },
+    {
+     "date": "2026-10-10",
+     "price": 599
+    },
+    {
+     "date": "2026-10-11",
+     "price": 599
+    },
+    {
+     "date": "2026-10-12",
+     "price": 599
+    },
+    {
+     "date": "2026-10-13",
+     "price": 599
+    },
+    {
+     "date": "2026-10-14",
+     "price": 599
+    },
+    {
+     "date": "2026-10-15",
+     "price": 599
+    },
+    {
+     "date": "2026-10-16",
+     "price": 599
+    },
+    {
+     "date": "2026-10-17",
+     "price": 599
+    },
+    {
+     "date": "2026-10-18",
+     "price": 599
+    },
+    {
+     "date": "2026-10-19",
+     "price": 599
+    },
+    {
+     "date": "2026-10-20",
+     "price": 599
+    },
+    {
+     "date": "2026-10-21",
+     "price": 599
+    },
+    {
+     "date": "2026-10-22",
+     "price": 599
+    },
+    {
+     "date": "2026-10-23",
+     "price": 599
+    },
+    {
+     "date": "2026-10-24",
+     "price": 599
+    },
+    {
+     "date": "2026-10-25",
+     "price": 599
+    },
+    {
+     "date": "2026-10-26",
+     "price": 599
+    },
+    {
+     "date": "2026-10-27",
+     "price": 599
+    },
+    {
+     "date": "2026-10-28",
+     "price": 599
+    },
+    {
+     "date": "2026-10-29",
+     "price": 599
+    },
+    {
+     "date": "2026-10-30",
+     "price": 599
+    },
+    {
+     "date": "2026-10-31",
+     "price": 599
+    },
+    {
+     "date": "2026-11-01",
+     "price": 599
+    },
+    {
+     "date": "2026-11-02",
+     "price": 599
+    },
+    {
+     "date": "2026-11-03",
+     "price": 599
+    },
+    {
+     "date": "2026-11-04",
+     "price": 599
+    },
+    {
+     "date": "2026-11-05",
+     "price": 599
+    },
+    {
+     "date": "2026-11-06",
+     "price": 599
+    },
+    {
+     "date": "2026-11-07",
+     "price": 599
+    },
+    {
+     "date": "2026-11-08",
+     "price": 599
+    },
+    {
+     "date": "2026-11-09",
+     "price": 599
+    },
+    {
+     "date": "2026-11-10",
+     "price": 599
+    },
+    {
+     "date": "2026-11-11",
+     "price": 599
+    },
+    {
+     "date": "2026-11-12",
+     "price": 599
+    },
+    {
+     "date": "2026-11-13",
+     "price": 599
+    },
+    {
+     "date": "2026-11-14",
+     "price": 599
+    },
+    {
+     "date": "2026-11-15",
+     "price": 599
+    },
+    {
+     "date": "2026-11-16",
+     "price": 599
+    },
+    {
+     "date": "2026-11-17",
+     "price": 599
+    },
+    {
+     "date": "2026-11-18",
+     "price": 599
+    },
+    {
+     "date": "2026-11-19",
+     "price": 599
+    },
+    {
+     "date": "2026-11-20",
+     "price": 599
+    },
+    {
+     "date": "2026-11-21",
+     "price": 599
+    },
+    {
+     "date": "2026-11-22",
+     "price": 599
+    },
+    {
+     "date": "2026-11-23",
+     "price": 599
+    },
+    {
+     "date": "2026-11-24",
+     "price": 599
+    },
+    {
+     "date": "2026-11-25",
+     "price": 599
+    },
+    {
+     "date": "2026-11-26",
+     "price": 599
+    },
+    {
+     "date": "2026-11-27",
+     "price": 599
+    },
+    {
+     "date": "2026-11-28",
+     "price": 599
+    },
+    {
+     "date": "2026-11-29",
+     "price": 599
+    },
+    {
+     "date": "2026-11-30",
+     "price": 599
+    },
+    {
+     "date": "2026-12-01",
+     "price": 599
+    },
+    {
+     "date": "2026-12-02",
+     "price": 599
+    },
+    {
+     "date": "2026-12-03",
+     "price": 599
+    },
+    {
+     "date": "2026-12-04",
+     "price": 599
+    }
+   ]
+  },
+  {
+   "slug": "model-y-diy-tint",
+   "name": "Model Y ceramic tint, DIY",
+   "category": "tint",
+   "models": [
+    "Y"
+   ],
+   "yearStart": 2020,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-12-04",
+   "summary": "Pre-cut ceramic film for Model Y Juniper and the older Y, installed at home. DIY Wrap Club starts the kit at $119. A higher film tier on the same page is $199. Shop tint on a Y is often several hundred in labor.",
+   "offers": [
+    {
+     "seller": "DIY Wrap Club",
+     "price": 119,
+     "url": "https://www.diywrapclub.com/products/diy-window-tint-kit-for-model-y",
+     "note": "Starting price. $199 is the higher tier on the same page."
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 119
+    },
+    {
+     "date": "2026-09-07",
+     "price": 119
+    },
+    {
+     "date": "2026-09-08",
+     "price": 119
+    },
+    {
+     "date": "2026-09-09",
+     "price": 119
+    },
+    {
+     "date": "2026-09-10",
+     "price": 119
+    },
+    {
+     "date": "2026-09-11",
+     "price": 119
+    },
+    {
+     "date": "2026-09-12",
+     "price": 119
+    },
+    {
+     "date": "2026-09-13",
+     "price": 119
+    },
+    {
+     "date": "2026-09-14",
+     "price": 119
+    },
+    {
+     "date": "2026-09-15",
+     "price": 119
+    },
+    {
+     "date": "2026-09-16",
+     "price": 119
+    },
+    {
+     "date": "2026-09-17",
+     "price": 119
+    },
+    {
+     "date": "2026-09-18",
+     "price": 119
+    },
+    {
+     "date": "2026-09-19",
+     "price": 119
+    },
+    {
+     "date": "2026-09-20",
+     "price": 119
+    },
+    {
+     "date": "2026-09-21",
+     "price": 119
+    },
+    {
+     "date": "2026-09-22",
+     "price": 119
+    },
+    {
+     "date": "2026-09-23",
+     "price": 119
+    },
+    {
+     "date": "2026-09-24",
+     "price": 119
+    },
+    {
+     "date": "2026-09-25",
+     "price": 119
+    },
+    {
+     "date": "2026-09-26",
+     "price": 119
+    },
+    {
+     "date": "2026-09-27",
+     "price": 119
+    },
+    {
+     "date": "2026-09-28",
+     "price": 119
+    },
+    {
+     "date": "2026-09-29",
+     "price": 119
+    },
+    {
+     "date": "2026-09-30",
+     "price": 119
+    },
+    {
+     "date": "2026-10-01",
+     "price": 119
+    },
+    {
+     "date": "2026-10-02",
+     "price": 119
+    },
+    {
+     "date": "2026-10-03",
+     "price": 119
+    },
+    {
+     "date": "2026-10-04",
+     "price": 119
+    },
+    {
+     "date": "2026-10-05",
+     "price": 119
+    },
+    {
+     "date": "2026-10-06",
+     "price": 119
+    },
+    {
+     "date": "2026-10-07",
+     "price": 119
+    },
+    {
+     "date": "2026-10-08",
+     "price": 119
+    },
+    {
+     "date": "2026-10-09",
+     "price": 119
+    },
+    {
+     "date": "2026-10-10",
+     "price": 119
+    },
+    {
+     "date": "2026-10-11",
+     "price": 119
+    },
+    {
+     "date": "2026-10-12",
+     "price": 119
+    },
+    {
+     "date": "2026-10-13",
+     "price": 119
+    },
+    {
+     "date": "2026-10-14",
+     "price": 119
+    },
+    {
+     "date": "2026-10-15",
+     "price": 119
+    },
+    {
+     "date": "2026-10-16",
+     "price": 119
+    },
+    {
+     "date": "2026-10-17",
+     "price": 119
+    },
+    {
+     "date": "2026-10-18",
+     "price": 119
+    },
+    {
+     "date": "2026-10-19",
+     "price": 119
+    },
+    {
+     "date": "2026-10-20",
+     "price": 119
+    },
+    {
+     "date": "2026-10-21",
+     "price": 119
+    },
+    {
+     "date": "2026-10-22",
+     "price": 119
+    },
+    {
+     "date": "2026-10-23",
+     "price": 119
+    },
+    {
+     "date": "2026-10-24",
+     "price": 119
+    },
+    {
+     "date": "2026-10-25",
+     "price": 119
+    },
+    {
+     "date": "2026-10-26",
+     "price": 119
+    },
+    {
+     "date": "2026-10-27",
+     "price": 119
+    },
+    {
+     "date": "2026-10-28",
+     "price": 119
+    },
+    {
+     "date": "2026-10-29",
+     "price": 119
+    },
+    {
+     "date": "2026-10-30",
+     "price": 119
+    },
+    {
+     "date": "2026-10-31",
+     "price": 119
+    },
+    {
+     "date": "2026-11-01",
+     "price": 119
+    },
+    {
+     "date": "2026-11-02",
+     "price": 119
+    },
+    {
+     "date": "2026-11-03",
+     "price": 119
+    },
+    {
+     "date": "2026-11-04",
+     "price": 119
+    },
+    {
+     "date": "2026-11-05",
+     "price": 119
+    },
+    {
+     "date": "2026-11-06",
+     "price": 119
+    },
+    {
+     "date": "2026-11-07",
+     "price": 119
+    },
+    {
+     "date": "2026-11-08",
+     "price": 119
+    },
+    {
+     "date": "2026-11-09",
+     "price": 119
+    },
+    {
+     "date": "2026-11-10",
+     "price": 119
+    },
+    {
+     "date": "2026-11-11",
+     "price": 119
+    },
+    {
+     "date": "2026-11-12",
+     "price": 119
+    },
+    {
+     "date": "2026-11-13",
+     "price": 119
+    },
+    {
+     "date": "2026-11-14",
+     "price": 119
+    },
+    {
+     "date": "2026-11-15",
+     "price": 119
+    },
+    {
+     "date": "2026-11-16",
+     "price": 119
+    },
+    {
+     "date": "2026-11-17",
+     "price": 119
+    },
+    {
+     "date": "2026-11-18",
+     "price": 119
+    },
+    {
+     "date": "2026-11-19",
+     "price": 119
+    },
+    {
+     "date": "2026-11-20",
+     "price": 119
+    },
+    {
+     "date": "2026-11-21",
+     "price": 119
+    },
+    {
+     "date": "2026-11-22",
+     "price": 119
+    },
+    {
+     "date": "2026-11-23",
+     "price": 119
+    },
+    {
+     "date": "2026-11-24",
+     "price": 119
+    },
+    {
+     "date": "2026-11-25",
+     "price": 119
+    },
+    {
+     "date": "2026-11-26",
+     "price": 119
+    },
+    {
+     "date": "2026-11-27",
+     "price": 119
+    },
+    {
+     "date": "2026-11-28",
+     "price": 119
+    },
+    {
+     "date": "2026-11-29",
+     "price": 119
+    },
+    {
+     "date": "2026-11-30",
+     "price": 119
+    },
+    {
+     "date": "2026-12-01",
+     "price": 119
+    },
+    {
+     "date": "2026-12-02",
+     "price": 119
+    },
+    {
+     "date": "2026-12-03",
+     "price": 119
+    },
+    {
+     "date": "2026-12-04",
+     "price": 119
+    }
+   ]
+  },
+  {
+   "slug": "model-3-diy-tint",
+   "name": "Model 3 ceramic tint, DIY",
+   "category": "tint",
+   "models": [
+    "3"
+   ],
+   "yearStart": 2017,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-12-04",
+   "summary": "Pre-cut ceramic tint you install yourself. The pre-Highland kit and the Highland kit are different cuts, both starting at $119 on September 29, 2026. Match the car.",
+   "offers": [
+    {
+     "seller": "DIY Wrap Club, pre-Highland",
+     "price": 119,
+     "url": "https://www.diywrapclub.com/products/diy-window-tint-kit-for-model-3",
+     "note": "2017–2023 cut. Direct shop."
+    },
+    {
+     "seller": "DIY Wrap Club, Highland",
+     "price": 119,
+     "url": "https://www.diywrapclub.com/products/diy-window-tint-kit-for-model-3-highland",
+     "note": "2024–2026 cut. Direct shop."
+    }
+   ],
+   "score": -17,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -3,
+     "detail": "DIY Wrap Club, pre-Highland and DIY Wrap Club, Highland are bunched (0.0% is not a real gap). The low end is crowded, not a lone deal."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 119
+    },
+    {
+     "date": "2026-09-07",
+     "price": 119
+    },
+    {
+     "date": "2026-09-08",
+     "price": 119
+    },
+    {
+     "date": "2026-09-09",
+     "price": 119
+    },
+    {
+     "date": "2026-09-10",
+     "price": 119
+    },
+    {
+     "date": "2026-09-11",
+     "price": 119
+    },
+    {
+     "date": "2026-09-12",
+     "price": 119
+    },
+    {
+     "date": "2026-09-13",
+     "price": 119
+    },
+    {
+     "date": "2026-09-14",
+     "price": 119
+    },
+    {
+     "date": "2026-09-15",
+     "price": 119
+    },
+    {
+     "date": "2026-09-16",
+     "price": 119
+    },
+    {
+     "date": "2026-09-17",
+     "price": 119
+    },
+    {
+     "date": "2026-09-18",
+     "price": 119
+    },
+    {
+     "date": "2026-09-19",
+     "price": 119
+    },
+    {
+     "date": "2026-09-20",
+     "price": 119
+    },
+    {
+     "date": "2026-09-21",
+     "price": 119
+    },
+    {
+     "date": "2026-09-22",
+     "price": 119
+    },
+    {
+     "date": "2026-09-23",
+     "price": 119
+    },
+    {
+     "date": "2026-09-24",
+     "price": 119
+    },
+    {
+     "date": "2026-09-25",
+     "price": 119
+    },
+    {
+     "date": "2026-09-26",
+     "price": 119
+    },
+    {
+     "date": "2026-09-27",
+     "price": 119
+    },
+    {
+     "date": "2026-09-28",
+     "price": 119
+    },
+    {
+     "date": "2026-09-29",
+     "price": 119
+    },
+    {
+     "date": "2026-09-30",
+     "price": 119
+    },
+    {
+     "date": "2026-10-01",
+     "price": 119
+    },
+    {
+     "date": "2026-10-02",
+     "price": 119
+    },
+    {
+     "date": "2026-10-03",
+     "price": 119
+    },
+    {
+     "date": "2026-10-04",
+     "price": 119
+    },
+    {
+     "date": "2026-10-05",
+     "price": 119
+    },
+    {
+     "date": "2026-10-06",
+     "price": 119
+    },
+    {
+     "date": "2026-10-07",
+     "price": 119
+    },
+    {
+     "date": "2026-10-08",
+     "price": 119
+    },
+    {
+     "date": "2026-10-09",
+     "price": 119
+    },
+    {
+     "date": "2026-10-10",
+     "price": 119
+    },
+    {
+     "date": "2026-10-11",
+     "price": 119
+    },
+    {
+     "date": "2026-10-12",
+     "price": 119
+    },
+    {
+     "date": "2026-10-13",
+     "price": 119
+    },
+    {
+     "date": "2026-10-14",
+     "price": 119
+    },
+    {
+     "date": "2026-10-15",
+     "price": 119
+    },
+    {
+     "date": "2026-10-16",
+     "price": 119
+    },
+    {
+     "date": "2026-10-17",
+     "price": 119
+    },
+    {
+     "date": "2026-10-18",
+     "price": 119
+    },
+    {
+     "date": "2026-10-19",
+     "price": 119
+    },
+    {
+     "date": "2026-10-20",
+     "price": 119
+    },
+    {
+     "date": "2026-10-21",
+     "price": 119
+    },
+    {
+     "date": "2026-10-22",
+     "price": 119
+    },
+    {
+     "date": "2026-10-23",
+     "price": 119
+    },
+    {
+     "date": "2026-10-24",
+     "price": 119
+    },
+    {
+     "date": "2026-10-25",
+     "price": 119
+    },
+    {
+     "date": "2026-10-26",
+     "price": 119
+    },
+    {
+     "date": "2026-10-27",
+     "price": 119
+    },
+    {
+     "date": "2026-10-28",
+     "price": 119
+    },
+    {
+     "date": "2026-10-29",
+     "price": 119
+    },
+    {
+     "date": "2026-10-30",
+     "price": 119
+    },
+    {
+     "date": "2026-10-31",
+     "price": 119
+    },
+    {
+     "date": "2026-11-01",
+     "price": 119
+    },
+    {
+     "date": "2026-11-02",
+     "price": 119
+    },
+    {
+     "date": "2026-11-03",
+     "price": 119
+    },
+    {
+     "date": "2026-11-04",
+     "price": 119
+    },
+    {
+     "date": "2026-11-05",
+     "price": 119
+    },
+    {
+     "date": "2026-11-06",
+     "price": 119
+    },
+    {
+     "date": "2026-11-07",
+     "price": 119
+    },
+    {
+     "date": "2026-11-08",
+     "price": 119
+    },
+    {
+     "date": "2026-11-09",
+     "price": 119
+    },
+    {
+     "date": "2026-11-10",
+     "price": 119
+    },
+    {
+     "date": "2026-11-11",
+     "price": 119
+    },
+    {
+     "date": "2026-11-12",
+     "price": 119
+    },
+    {
+     "date": "2026-11-13",
+     "price": 119
+    },
+    {
+     "date": "2026-11-14",
+     "price": 119
+    },
+    {
+     "date": "2026-11-15",
+     "price": 119
+    },
+    {
+     "date": "2026-11-16",
+     "price": 119
+    },
+    {
+     "date": "2026-11-17",
+     "price": 119
+    },
+    {
+     "date": "2026-11-18",
+     "price": 119
+    },
+    {
+     "date": "2026-11-19",
+     "price": 119
+    },
+    {
+     "date": "2026-11-20",
+     "price": 119
+    },
+    {
+     "date": "2026-11-21",
+     "price": 119
+    },
+    {
+     "date": "2026-11-22",
+     "price": 119
+    },
+    {
+     "date": "2026-11-23",
+     "price": 119
+    },
+    {
+     "date": "2026-11-24",
+     "price": 119
+    },
+    {
+     "date": "2026-11-25",
+     "price": 119
+    },
+    {
+     "date": "2026-11-26",
+     "price": 119
+    },
+    {
+     "date": "2026-11-27",
+     "price": 119
+    },
+    {
+     "date": "2026-11-28",
+     "price": 119
+    },
+    {
+     "date": "2026-11-29",
+     "price": 119
+    },
+    {
+     "date": "2026-11-30",
+     "price": 119
+    },
+    {
+     "date": "2026-12-01",
+     "price": 119
+    },
+    {
+     "date": "2026-12-02",
+     "price": 119
+    },
+    {
+     "date": "2026-12-03",
+     "price": 119
+    },
+    {
+     "date": "2026-12-04",
+     "price": 119
+    }
+   ]
+  },
+  {
+   "slug": "carpro-reset",
+   "name": "CARPRO Reset wash shampoo",
+   "category": "wash",
+   "models": [
+    "3",
+    "Y",
+    "S",
+    "X",
+    "CT"
+   ],
+   "yearStart": 2012,
+   "yearEnd": 2026,
+   "origin": "KR",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-12-04",
+   "summary": "The shampoo to use on Tesla paint, which marks if you drag grit across it. Reset is pH-neutral in the bucket and is made for ceramic coatings and sealants, so it does not strip them. 500 ml was $26.99 on September 21, 2026. Skip tunnel brushes and dish soap.",
+   "offers": [
+    {
+     "seller": "CARPRO on Amazon",
+     "price": 20.99,
+     "url": "https://www.amazon.com/dp/B00K71AY1W?tag=teslaup20-20",
+     "sponsored": true,
+     "note": "500 ml.",
+     "was": 26.99,
+     "wasOn": "2026-09-21"
+    }
+   ],
+   "score": 2,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "The last two prints are effectively flat."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": 6,
+     "detail": "the week before Christmas is 14 days out, and this price is already marked down. Waiting is how you miss it."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 26.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 20.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 20.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 20.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 20.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 20.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 20.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 20.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 20.99
+    }
+   ]
+  },
+  {
+   "slug": "honeydew-snow-foam",
+   "name": "Honeydew snow foam, gallon",
+   "category": "wash",
+   "models": [
+    "3",
+    "Y",
+    "S",
+    "X",
+    "CT"
+   ],
+   "yearStart": 2012,
+   "yearEnd": 2026,
+   "origin": "US",
+   "saleSensitive": true,
+   "bigTicket": false,
+   "checked": "2026-09-29",
+   "summary": "Chemical Guys Honeydew, the gallon, for a foam cannon or a two-bucket wash. pH-balanced and marked safe on wax and sealant, which is what you want on soft Tesla clear. Amazon store print was $44.99 with delivery dated October 2, 2026. Foam lifts dirt. A dirty mitt puts it back.",
+   "offers": [
+    {
+     "seller": "Chemical Guys on Amazon",
+     "price": 44.99,
+     "url": "https://www.amazon.com/s?k=Chemical+Guys+Honeydew+Snow+Foam+car+wash+1+gallon&tag=teslaup20-20",
+     "sponsored": true,
+     "note": "Gallon size."
+    }
+   ],
+   "score": -18,
+   "signal": "hold",
+   "change14": 0,
+   "factors": [
+    {
+     "id": "price",
+     "label": "Price pattern",
+     "impact": 0,
+     "detail": "Only one price print is on file, so there is no dip or hike to score. Timing comes from the other factors."
+    },
+    {
+     "id": "holiday",
+     "label": "Holiday sales",
+     "impact": -14,
+     "detail": "the week before Christmas is 14 days out and this print has not broken lower. Sale-sensitive parts often dip inside that window."
+    },
+    {
+     "id": "competition",
+     "label": "Competition",
+     "impact": -4,
+     "detail": "One seller on file. Nobody is undercutting them, so there is no spread to harvest."
+    }
+   ],
+   "series": [
+    {
+     "date": "2026-09-06",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-07",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-08",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-09",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-10",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-11",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-12",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-13",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-14",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-15",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-16",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-17",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-18",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-19",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-20",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-21",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-22",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-23",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-24",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-25",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-26",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-27",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-28",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-29",
+     "price": 44.99
+    },
+    {
+     "date": "2026-09-30",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-01",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-02",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-03",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-04",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-05",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-06",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-07",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-08",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-09",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-10",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-11",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-12",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-13",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-14",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-15",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-16",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-17",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-18",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-19",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-20",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-21",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-22",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-23",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-24",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-25",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-26",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-27",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-28",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-29",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-30",
+     "price": 44.99
+    },
+    {
+     "date": "2026-10-31",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-01",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-02",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-03",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-04",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-05",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-06",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-07",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-08",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-09",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-10",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-11",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-12",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-13",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-14",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-15",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-16",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-17",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-18",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-19",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-20",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-21",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-22",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-23",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-24",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-25",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-26",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-27",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-28",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-29",
+     "price": 44.99
+    },
+    {
+     "date": "2026-11-30",
+     "price": 44.99
+    },
+    {
+     "date": "2026-12-01",
+     "price": 44.99
+    },
+    {
+     "date": "2026-12-02",
+     "price": 44.99
+    },
+    {
+     "date": "2026-12-03",
+     "price": 44.99
+    },
+    {
+     "date": "2026-12-04",
+     "price": 44.99
+    }
+   ]
+  }
+ ]
+}
